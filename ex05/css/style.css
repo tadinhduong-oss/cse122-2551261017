@@ -1,0 +1,53 @@
+body {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+/* Tiêu đề công ty */
+h1 {
+  color: #C2185B;
+  font-size: 26px;
+  text-align: center;
+  margin: 0 0 22px;
+}
+
+/* Lưới 2 cột: trái 220px, phải phần còn lại */
+.bo-cuc-2-cot {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 24px;
+}
+
+.cot-trai img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Nhãn tiêu đề mục */
+.nhan-muc {
+  display: inline-block;
+  background: #FFC0CB;
+  color: #000;
+  font-weight: bold;
+  font-size: 16px;
+  padding: 4px 10px;
+  margin: 0 0 8px;
+}
+
+/* Hai kiểu danh sách */
+.ds-vuong,
+.ds-tron {
+  line-height: 1.9;
+  margin: 0 0 16px;
+}
+.ds-vuong { list-style-type: square; }
+.ds-tron  { list-style-type: circle; }
+
+/* Dòng bản quyền */
+.ban-quyen {
+  color: #0000EE;
+  text-decoration: underline;
+  text-align: center;
+}
