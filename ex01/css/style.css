@@ -1,0 +1,45 @@
+body {
+  display: flex;
+  justify-content: center;   /* căn giữa khung theo chiều ngang */
+  margin: 0;
+  padding: 24px;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+/* Khung bao bài thơ */
+.khung-tho {
+  width: 640px;
+  max-width: 100%;
+  box-sizing: border-box;
+  background: #FFFDE7;
+  border: 1px solid #9E9E9E;
+  padding: 24px;
+  text-align: center;
+}
+
+/* Tiêu đề: dải băng hồng đầu bài */
+.khung-tho h1 {
+  color: #D40000;
+  background: #FFD9E6;
+  font-size: 26px;
+  text-transform: uppercase;
+  padding: 6px 0;
+  margin: 0 0 20px;
+}
+
+/* Định dạng chung cho các khổ thơ */
+.kho {
+  font-style: italic;
+  line-height: 1.7;
+  margin: 0;
+}
+.kho.xanh { color: #0033CC; }
+.kho.do   { color: #D40000; }
+
+/* Đường kẻ ngang giữa các khổ */
+hr {
+  width: 55%;
+  border: none;
+  border-top: 1px solid #0033CC;
+  margin: 16px auto;
+}
