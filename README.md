@@ -65,6 +65,7 @@ exNN/
 - Tự tính thứ trong tuần bằng `Date` và `Intl.DateTimeFormat`
 - Lời chào đổi theo giờ của máy (sáng, chiều, tối)
 - Báo lỗi khi nhập ngày không có thật, ví dụ 31/2
+- Ảnh nền lặp `Nen.gif`, tạo bằng script Python
 
 ## Bài 13 - Đồng hồ số
 
