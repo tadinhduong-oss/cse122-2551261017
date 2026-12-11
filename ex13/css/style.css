@@ -1,0 +1,51 @@
+/* Toàn trang */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 40px 16px;
+  background: #f0f2f5;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Khung chính: căn giữa */
+.khung-bai {
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+/* Khung đồng hồ nền đen */
+.dong-ho {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  padding: 20px;
+  background: #000000;
+  border-radius: 10px;
+}
+
+/* Ảnh số: co lại theo khung để 8 ảnh không tràn trên điện thoại */
+.dong-ho img {
+  display: block;
+  max-width: 12%;
+  height: auto;
+}
+
+/* Ảnh hai chấm rộng bằng nửa ảnh số, nên co bằng một nửa để luôn cao bằng số */
+.dong-ho .hai-cham {
+  max-width: 6%;
+}
+
+/* Lời chào */
+.chao {
+  margin: 24px 0 0;
+  padding: 16px;
+  background: #FFFFFF;
+  border-radius: 10px;
+  color: #C62828;
+  font-size: 40px;
+  text-align: center;
+}
