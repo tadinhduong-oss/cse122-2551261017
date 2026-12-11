@@ -16,6 +16,7 @@ Repository chứa các bài tập môn CSE122. Mỗi bài nằm trong một thư
 | `ex08` | Cổng thông tin chuyên mục "Ai? Cái gì? Ở đâu?" |
 | `ex09` | Trang Hồ sơ cá nhân trực tuyến (CV Online) |
 | `ex10` | Trang Biểu mẫu liên hệ khách hàng (HTML5 Form) |
+| `ex11` | Thư viện ảnh danh thắng Việt Nam (figure / figcaption) |
 
 ## Cấu trúc mỗi bài
 
@@ -46,6 +47,13 @@ exNN/
 - Mỗi nhãn `label` nối với ô nhập bằng `for` và `id`
 - Trình duyệt báo lỗi khi bỏ trống ô bắt buộc hoặc nhập sai dạng email
 - Các ô ngắn xếp 2 cột, chuyển thành 1 cột trên màn hình nhỏ
+
+## Bài 11 - Thư viện ảnh
+
+- Mỗi ảnh đặt trong `figure`, chú thích bằng `figcaption`
+- Lưới 3 cột, còn 2 cột rồi 1 cột trên màn hình nhỏ
+- Các ảnh cao bằng nhau nhờ `object-fit: cover`
+- Ảnh cắt từ hình minh họa trong đề bài
 
 ## Công nghệ
 
