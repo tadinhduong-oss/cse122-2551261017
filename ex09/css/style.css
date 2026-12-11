@@ -1,0 +1,153 @@
+/* Màu dùng chung: khai báo ở đây, gọi bằng var(--ten-mau) */
+:root {
+  --xanh: #1565C0;
+  --xanh-dam: #0d3f7a;
+  --trang: #FFFFFF;
+  --vien: #e3ebf5;
+  --nen-trang: #eef2f7;
+  --nen-chip: #e3f0fd;
+  --chu: #333333;
+  --bong: rgba(13, 63, 122, 0.15);
+}
+
+/* Toàn trang */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  padding: 40px 16px;
+  background: var(--nen-trang);
+  color: var(--chu);
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.6;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  color: var(--xanh);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Khung thẻ CV: 2 cột */
+.the-cv {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  max-width: 860px;
+  margin: 0 auto;
+  background: var(--trang);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 24px var(--bong);
+}
+
+/* Cột trái */
+.cot-trai {
+  padding: 32px 24px;
+  background: linear-gradient(180deg, var(--xanh), var(--xanh-dam));
+  color: var(--trang);
+}
+
+.cot-trai header {
+  text-align: center;
+}
+
+.avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 110px;
+  height: 110px;
+  margin: 0 auto 16px;
+  background: var(--trang);
+  color: var(--xanh);
+  border-radius: 50%;
+  font-size: 40px;
+  font-weight: 700;
+}
+
+.cot-trai h1 {
+  font-size: 22px;
+  line-height: 1.3;
+}
+
+.chuc-danh {
+  margin-top: 4px;
+  font-size: 14px;
+}
+
+.lien-he {
+  margin-top: 24px;
+  font-size: 14px;
+  text-align: left;
+}
+
+.lien-he li {
+  margin-bottom: 10px;
+  overflow-wrap: anywhere;
+}
+
+.lien-he a {
+  color: inherit;
+}
+
+/* Cột phải */
+.cot-phai {
+  padding: 32px;
+}
+
+.cot-phai section + section {
+  margin-top: 24px;
+}
+
+.cot-phai h3 {
+  margin-bottom: 12px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid var(--vien);
+  color: var(--xanh);
+  font-size: 18px;
+}
+
+.cot-phai a {
+  text-decoration: underline;
+}
+
+/* Kỹ năng dạng viên thuốc */
+.ky-nang {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.ky-nang li {
+  padding: 4px 14px;
+  background: var(--nen-chip);
+  color: var(--xanh);
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Màn hình nhỏ (điện thoại) */
+@media (max-width: 600px) {
+  body {
+    padding: 16px;
+  }
+
+  .the-cv {
+    grid-template-columns: 1fr;
+  }
+
+  .cot-phai {
+    padding: 24px;
+  }
+}
