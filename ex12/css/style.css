@@ -8,11 +8,11 @@
   box-sizing: border-box;
 }
 
-/* Nền trang. Khi có ảnh, thêm: background-image: url("../images/Nen.gif"); */
+/* Nền trang: ảnh nhỏ lặp lại, có màu nền dự phòng */
 body {
   margin: 0;
   padding: 40px 16px;
-  background-color: #e8eef3;
+  background: #e8eef3 url("../images/Nen.gif") repeat;
   font-family: "Segoe UI", Arial, sans-serif;
 }
 
