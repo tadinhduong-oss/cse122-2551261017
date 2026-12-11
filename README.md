@@ -18,6 +18,7 @@ Repository chứa các bài tập môn CSE122. Mỗi bài nằm trong một thư
 | `ex10` | Trang Biểu mẫu liên hệ khách hàng (HTML5 Form) |
 | `ex11` | Thư viện ảnh danh thắng Việt Nam (figure / figcaption) |
 | `ex12` | Ứng dụng In lịch tờ theo Ngày - Tháng - Năm |
+| `ex13` | Đồng hồ số điện tử thời gian thực (setInterval) |
 
 ## Cấu trúc mỗi bài
 
@@ -64,6 +65,14 @@ exNN/
 - Tự tính thứ trong tuần bằng `Date` và `Intl.DateTimeFormat`
 - Lời chào đổi theo giờ của máy (sáng, chiều, tối)
 - Báo lỗi khi nhập ngày không có thật, ví dụ 31/2
+
+## Bài 13 - Đồng hồ số
+
+- Hiện giờ, phút, giây bằng ảnh số `00.gif` đến `09.gif`
+- Tách hàng chục bằng `Math.floor(n / 10)`, hàng đơn vị bằng `n % 10`
+- Tự cập nhật mỗi giây bằng `setInterval`
+- Lời chào đổi theo giờ của máy
+- Ảnh số kiểu LED 7 thanh, tạo bằng script Python
 
 ## Công nghệ
 
