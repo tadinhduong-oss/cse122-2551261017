@@ -1,0 +1,154 @@
+/* Màu dùng chung: #0f766e (xanh cổ vịt), #e2e8f0 (xám nhạt), #FFFFFF */
+:root {
+  --xanh: #0f766e;
+  --xam-nhat: #e2e8f0;
+  --trang: #FFFFFF;
+  --nen-trang: #f1f5f9;
+  --vien: #cbd5e1;
+  --chu: #1e293b;
+}
+
+/* Toàn trang */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 40px 16px;
+  background: var(--nen-trang);
+  color: var(--chu);
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.5;
+}
+
+/* Khung thẻ form: nền trắng, bo góc 12px, overflow hidden, đổ bóng */
+.the-form {
+  max-width: 660px;
+  margin: 0 auto;
+  background: var(--trang);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 24px rgba(15, 23, 42, 0.12);
+}
+
+/* Đầu thẻ: nền xanh, chữ trắng, padding 20px 26px */
+.the-form header {
+  padding: 20px 26px;
+  background: var(--xanh);
+  color: var(--trang);
+}
+
+.the-form h1 {
+  margin: 0 0 4px;
+  font-size: 24px;
+}
+
+.the-form header p {
+  margin: 0;
+  font-size: 15px;
+}
+
+/* Thân form: các hàng xếp dọc, cách đều nhau */
+form {
+  display: grid;
+  gap: 16px;
+  padding: 24px 26px;
+}
+
+/* Hàng 2 cột: grid 1fr 1fr, gap 16px */
+.dong-2-cot {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+/* Ô nhập: input, select, textarea */
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+  display: block;
+  width: 100%;
+  padding: 10px 12px;
+  background: var(--trang);
+  color: inherit;
+  border: 1px solid var(--vien);
+  border-radius: 6px;
+  font: inherit;
+}
+
+textarea {
+  resize: vertical;
+}
+
+:focus-visible {
+  outline: 2px solid var(--xanh);
+  outline-offset: 2px;
+}
+
+/* Dòng checkbox */
+.dong-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.dong-checkbox input {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  accent-color: var(--xanh);
+}
+
+.dong-checkbox label {
+  margin: 0;
+  font-weight: 400;
+}
+
+/* Hai nút bấm */
+.dong-nut {
+  display: flex;
+  gap: 12px;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button[type="submit"] {
+  background: var(--xanh);
+  color: var(--trang);
+}
+
+button[type="reset"] {
+  background: var(--xam-nhat);
+  color: var(--chu);
+}
+
+button:hover {
+  filter: brightness(0.94);
+}
+
+/* Màn hình nhỏ (điện thoại): còn 1 cột */
+@media (max-width: 600px) {
+  body {
+    padding: 16px;
+  }
+
+  .dong-2-cot {
+    grid-template-columns: 1fr;
+  }
+}
