@@ -17,6 +17,7 @@ Repository chứa các bài tập môn CSE122. Mỗi bài nằm trong một thư
 | `ex09` | Trang Hồ sơ cá nhân trực tuyến (CV Online) |
 | `ex10` | Trang Biểu mẫu liên hệ khách hàng (HTML5 Form) |
 | `ex11` | Thư viện ảnh danh thắng Việt Nam (figure / figcaption) |
+| `ex12` | Ứng dụng In lịch tờ theo Ngày - Tháng - Năm |
 
 ## Cấu trúc mỗi bài
 
@@ -25,6 +26,8 @@ exNN/
 ├── index.html
 ├── css/
 │   └── style.css
+├── js/            (nếu bài có JavaScript)
+│   └── script.js
 └── images/        (nếu bài có ảnh)
 ```
 
@@ -55,9 +58,16 @@ exNN/
 - Các ảnh cao bằng nhau nhờ `object-fit: cover`
 - Ảnh cắt từ hình minh họa trong đề bài
 
+## Bài 12 - In lịch tờ
+
+- Nhập ngày, tháng, năm rồi bấm "In lịch", tờ lịch cập nhật mà không tải lại trang
+- Tự tính thứ trong tuần bằng `Date` và `Intl.DateTimeFormat`
+- Lời chào đổi theo giờ của máy (sáng, chiều, tối)
+- Báo lỗi khi nhập ngày không có thật, ví dụ 31/2
+
 ## Công nghệ
 
-HTML5, CSS3
+HTML5, CSS3, JavaScript
 
 ## Tác giả
 
