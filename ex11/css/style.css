@@ -1,0 +1,87 @@
+/* Màu dùng chung: #0f172a (nền), #1e293b (thẻ), #e2e8f0 (chữ), #94a3b8 (mô tả) */
+:root {
+  --nen: #0f172a;
+  --the: #1e293b;
+  --chu: #e2e8f0;
+  --mo-ta: #94a3b8;
+}
+
+/* Toàn trang */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 40px 16px;
+  background: var(--nen);
+  color: var(--chu);
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.5;
+}
+
+/* Khung thư viện: rộng 1000px, căn giữa */
+.thu-vien {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Tiêu đề và mô tả: căn giữa */
+.thu-vien header {
+  margin-bottom: 28px;
+  text-align: center;
+}
+
+.thu-vien h1 {
+  margin: 0 0 6px;
+  font-size: 30px;
+}
+
+.thu-vien header p {
+  margin: 0;
+  color: var(--mo-ta);
+}
+
+/* Lưới ảnh: 3 cột bằng nhau, gap 18px */
+.luoi-anh {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+/* Khung từng ảnh: margin 0, nền, bo góc 10px, overflow hidden */
+figure {
+  margin: 0;
+  background: var(--the);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Ảnh: rộng 100%, cao 170px, object-fit cover, display block */
+figure img {
+  display: block;
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+}
+
+/* Chú thích dưới ảnh */
+figcaption {
+  padding: 12px 14px;
+  font-size: 15px;
+  text-align: center;
+}
+
+/* Màn hình vừa: 2 cột */
+@media (max-width: 800px) {
+  .luoi-anh {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Điện thoại: 1 cột */
+@media (max-width: 500px) {
+  .luoi-anh {
+    grid-template-columns: 1fr;
+  }
+}
