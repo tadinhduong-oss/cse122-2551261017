@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Máy tính bỏ túi</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="may-tinh">
+    <!-- Màn hình 2 dòng: phép tính và kết quả -->
+    <div class="man-hinh">
+      <div class="phep-tinh" id="phep-tinh"></div>
+      <div class="ket-qua" id="ket-qua">0</div>
+    </div>
+
+    <!-- Bàn phím 4 cột x 5 hàng. data-phim cho JavaScript biết nút nào được bấm -->
+    <div class="ban-phim" id="ban-phim">
+      <!-- Hàng 1 -->
+      <button type="button" class="nut-xoa" data-phim="C">C</button>
+      <button type="button" class="nut-phep" data-phim="()">( )</button>
+      <button type="button" class="nut-phep" data-phim="%">%</button>
+      <button type="button" class="nut-phep" data-phim="÷">÷</button>
+
+      <!-- Hàng 2 -->
+      <button type="button" data-phim="7">7</button>
+      <button type="button" data-phim="8">8</button>
+      <button type="button" data-phim="9">9</button>
+      <button type="button" class="nut-phep" data-phim="×">×</button>
+
+      <!-- Hàng 3 -->
+      <button type="button" data-phim="4">4</button>
+      <button type="button" data-phim="5">5</button>
+      <button type="button" data-phim="6">6</button>
+      <button type="button" class="nut-phep" data-phim="−">−</button>
+
+      <!-- Hàng 4 -->
+      <button type="button" data-phim="1">1</button>
+      <button type="button" data-phim="2">2</button>
+      <button type="button" data-phim="3">3</button>
+      <button type="button" class="nut-phep" data-phim="+">+</button>
+
+      <!-- Hàng 5: nút 0 chiếm 2 cột -->
+      <button type="button" class="nut-khong" data-phim="0">0</button>
+      <button type="button" data-phim=".">.</button>
+      <button type="button" class="nut-bang" data-phim="=">=</button>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
