@@ -1,0 +1,98 @@
+/* Màu dùng chung */
+:root {
+  --xanh: #2E7D32;
+  --xanh-dam: #1b5e20;
+  --vang: #FFEB3B;
+  --vien: #e0e6df;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #FFFFFF;
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.5;
+}
+
+/* Dải tiêu đề (mẫu) */
+header {
+  padding: 18px;
+  background: var(--xanh);
+  color: var(--vang);
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 26px;
+}
+
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Đoạn dẫn nhập: in nghiêng, có đường kẻ bên dưới */
+.dan-nhap {
+  margin: 0;
+  padding: 14px 24px;
+  border-bottom: 1px solid var(--vien);
+  color: var(--xanh-dam);
+  font-style: italic;
+}
+
+/* Lưới kỳ quan: 3 cột bằng nhau */
+.luoi-ky-quan {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  padding: 20px 24px;
+}
+
+/* Thẻ kỳ quan: overflow hidden để ảnh được bo góc theo thẻ */
+.the {
+  border: 1px solid var(--vien);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* Ảnh: cao 150px, viền nhấn xanh lá dưới chân */
+.the img {
+  display: block;
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-bottom: 3px solid var(--xanh);
+}
+
+/* Tiêu đề và mô tả trong thẻ */
+.the h2 {
+  margin: 12px 0 6px;
+  padding: 0 14px;
+  color: var(--xanh-dam);
+  font-size: 17px;
+}
+
+.the p {
+  margin: 0 0 14px;
+  padding: 0 14px;
+  color: #444444;
+  font-size: 14px;
+}
+
+/* Màn hình vừa: 2 cột */
+@media (max-width: 800px) {
+  .luoi-ky-quan {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Điện thoại: 1 cột */
+@media (max-width: 500px) {
+  .luoi-ky-quan {
+    grid-template-columns: 1fr;
+  }
+}
