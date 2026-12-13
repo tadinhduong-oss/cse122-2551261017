@@ -1,0 +1,83 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  margin: 0;
+  padding: 16px;
+  background: #e5e7eb;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Vỏ máy tính */
+.may-tinh {
+  width: 320px;
+  padding: 18px;
+  border-radius: 16px;
+  background: #111827;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+/* Màn hình: overflow-wrap để số dài không tràn ra ngoài */
+.man-hinh {
+  margin-bottom: 16px;
+  padding: 14px;
+  border-radius: 8px;
+  background: #022c22;
+  color: #4ade80;
+  font-family: Consolas, monospace;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.phep-tinh {
+  min-height: 24px;
+  font-size: 16px;
+}
+
+.ket-qua {
+  font-size: 34px;
+}
+
+/* Bàn phím: lưới 4 cột bằng nhau */
+.ban-phim {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+/* Nút bấm: nền mặc định dùng cho số và dấu chấm */
+.ban-phim button {
+  height: 52px;
+  border: none;
+  border-radius: 8px;
+  background: #25313f;
+  color: #ffffff;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.ban-phim .nut-phep {
+  background: #0d6efd;
+}
+
+.ban-phim .nut-xoa {
+  background: #dc2626;
+}
+
+.ban-phim .nut-bang {
+  background: #16a34a;
+}
+
+/* Nút 0 chiếm 2 cột */
+.ban-phim .nut-khong {
+  grid-column: span 2;
+}
+
+.ban-phim button:hover {
+  filter: brightness(1.2);
+}
