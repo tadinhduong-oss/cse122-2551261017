@@ -20,6 +20,7 @@ Repository chứa các bài tập môn CSE122. Mỗi bài nằm trong một thư
 | `ex12` | Ứng dụng In lịch tờ theo Ngày - Tháng - Năm |
 | `ex13` | Đồng hồ số điện tử thời gian thực (setInterval) |
 | `ex14` | Trang chuyên đề "6 kỳ quan thiên nhiên Việt Nam" |
+| `ex15` | Ứng dụng Máy tính bỏ túi đơn giản (Calculator) |
 
 ## Cấu trúc mỗi bài
 
@@ -82,6 +83,13 @@ exNN/
 - Các thẻ `article` được tạo từ mảng bằng `forEach` và `createElement`, tự đánh số 1 đến 6
 - Lưới 3 cột, còn 2 cột rồi 1 cột trên màn hình nhỏ
 - Ảnh cao 150px nhờ `object-fit: cover`, có viền xanh lá dưới chân ảnh
+
+## Bài 15 - Máy tính bỏ túi
+
+- Bàn phím lưới 4 cột × 5 hàng bằng CSS Grid, nút `0` chiếm 2 cột
+- Màn hình 2 dòng: phép tính đang nhập và kết quả
+- Chỉ tính khi biểu thức gồm số, dấu chấm, ngoặc và `+ - * /`
+- Báo "Lỗi" khi phép tính sai hoặc chia cho 0
 
 ## Công nghệ
 
