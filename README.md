@@ -19,6 +19,7 @@ Repository chứa các bài tập môn CSE122. Mỗi bài nằm trong một thư
 | `ex11` | Thư viện ảnh danh thắng Việt Nam (figure / figcaption) |
 | `ex12` | Ứng dụng In lịch tờ theo Ngày - Tháng - Năm |
 | `ex13` | Đồng hồ số điện tử thời gian thực (setInterval) |
+| `ex14` | Trang chuyên đề "6 kỳ quan thiên nhiên Việt Nam" |
 
 ## Cấu trúc mỗi bài
 
@@ -74,6 +75,13 @@ exNN/
 - Tự cập nhật mỗi giây bằng `setInterval`
 - Lời chào đổi theo giờ của máy
 - Ảnh số kiểu LED 7 thanh, tạo bằng script Python
+
+## Bài 14 - 6 kỳ quan thiên nhiên
+
+- Dữ liệu 6 kỳ quan lưu trong mảng đối tượng JavaScript
+- Các thẻ `article` được tạo từ mảng bằng `forEach` và `createElement`, tự đánh số 1 đến 6
+- Lưới 3 cột, còn 2 cột rồi 1 cột trên màn hình nhỏ
+- Ảnh cao 150px nhờ `object-fit: cover`, có viền xanh lá dưới chân ảnh
 
 ## Công nghệ
 
