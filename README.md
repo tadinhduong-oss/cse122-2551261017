@@ -21,6 +21,7 @@ Repository chứa các bài tập môn CSE122. Mỗi bài nằm trong một thư
 | `ex13` | Đồng hồ số điện tử thời gian thực (setInterval) |
 | `ex14` | Trang chuyên đề "6 kỳ quan thiên nhiên Việt Nam" |
 | `ex15` | Ứng dụng Máy tính bỏ túi đơn giản (Calculator) |
+| `ex16` | Ứng dụng Quản lý danh sách việc cần làm (To-do List) |
 
 ## Cấu trúc mỗi bài
 
@@ -90,6 +91,14 @@ exNN/
 - Màn hình 2 dòng: phép tính đang nhập và kết quả
 - Chỉ tính khi biểu thức gồm số, dấu chấm, ngoặc và `+ - * /`
 - Báo "Lỗi" khi phép tính sai hoặc chia cho 0
+
+## Bài 16 - Danh sách việc cần làm
+
+- Danh sách việc lưu trong mảng đối tượng `{ ten, done }`, trang vẽ lại từ mảng sau mỗi thao tác
+- Thêm việc bằng nút Thêm hoặc phím Enter (dùng `form` và sự kiện `submit`), không thêm việc rỗng
+- Bấm vào dòng để đánh dấu hoàn thành, bấm Xoá để xoá việc
+- Tự đếm "Còn X việc chưa hoàn thành", có `aria-live` cho trình đọc màn hình
+- Màu dùng biến CSS trong `:root`, thanh nhập xếp dọc trên màn hình nhỏ
 
 ## Công nghệ
 
