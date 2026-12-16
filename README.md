@@ -23,6 +23,7 @@ Repository chứa các bài tập môn CSE122. Mỗi bài nằm trong một thư
 | `ex15` | Ứng dụng Máy tính bỏ túi đơn giản (Calculator) |
 | `ex16` | Ứng dụng Quản lý danh sách việc cần làm (To-do List) |
 | `ex17` | Kiểm tra dữ liệu biểu mẫu đăng ký bằng JavaScript (Form Validation) |
+| `ex19` | Trang địa danh "Mũi Né – Huyền bí và quyến rũ" |
 
 ## Cấu trúc mỗi bài
 
@@ -108,6 +109,14 @@ exNN/
 - Kiểm tra ngay khi gõ (sự kiện `input`) và kiểm tra cả 4 ô khi bấm Đăng ký
 - Ô sai: viền đỏ, nền hồng, thông báo "✗ lý do"; ô đúng: viền xanh, thông báo "✓ Hợp lệ"
 - Có `aria-invalid`, `aria-describedby`, `aria-live`; con trỏ nhảy về ô sai đầu tiên
+
+## Bài 19 - Trang địa danh Mũi Né
+
+- Bố cục 2 cột bằng CSS Grid: ảnh 300px bên trái, nội dung bên phải (`300px 1fr`)
+- Ảnh bo góc 8px, có `box-shadow`
+- Tiêu đề màu vàng đồng `#C9A227` với `text-shadow` kép tạo khối nổi
+- Khung nội dung viền nét đứt `2px dashed #E07B00`, tô đỏ các địa danh Phan Thiết, Hòn Rơm
+- Màn hình nhỏ dưới 600px dồn về 1 cột
 
 ## Công nghệ
 
