@@ -1,0 +1,54 @@
+/* Màu dùng chung */
+:root {
+  --vang-dong: #C9A227;
+  --cam: #E07B00;
+  --do-dia-danh: #c62828;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 32px 16px;
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.7;
+  color: #333;
+}
+
+/* Bố cục 2 cột: ảnh 300px bên trái, chữ chiếm phần còn lại */
+.trang {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 24px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Bỏ lề mặc định của figure */
+.cot-anh {
+  margin: 0;
+}
+
+.cot-anh img {
+  display: block;
+  width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+}
+
+
+/* ===== PHẦN 3: tiêu đề (xong thì nhắn "19 xong tiêu đề") ===== */
+
+/* TODO 3: .cot-chu h1 - màu var(--vang-dong), cỡ 28px, margin-top 0,
+   text-shadow kép, ví dụ: 1px 1px 0 #7a5c00, 3px 3px 6px rgba(0,0,0,0.3) */
+
+
+/* ===== PHẦN 4: khung nội dung (xong thì nhắn "19 xong khung") ===== */
+
+/* TODO 4a: .khung - viền 2px dashed var(--cam), bo góc 8px, padding 16px 20px */
+
+/* TODO 4b: .dia-danh - màu var(--do-dia-danh) */
+
+/* TODO 4c: màn hình dưới 600px: .trang chỉ còn 1 cột (grid-template-columns: 1fr) */
