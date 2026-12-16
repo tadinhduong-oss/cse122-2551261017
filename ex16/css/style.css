@@ -1,0 +1,155 @@
+/* Màu dùng chung: đổi ở đây là đổi cả trang */
+:root {
+  --tim: #6d28d9;
+  --xam: #9ca3af;
+  --vien-dong: #ede9fe;
+  --nen-xoa: #fde2e2;
+  --chu-xoa: #b91c1c;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 32px 16px;
+  background: #f3f0fa;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Khung ứng dụng (mẫu) */
+.ung-dung {
+  max-width: 600px;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #FFFFFF;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.1);
+}
+
+/* Thanh tiêu đề (mẫu) */
+header {
+  padding: 18px 24px;
+  background: var(--tim);
+  color: #FFFFFF;
+}
+
+header h1 {
+  margin: 0 0 4px;
+  font-size: 24px;
+}
+
+header p {
+  margin: 0;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+/* Ẩn nhãn khỏi màn hình nhưng trình đọc màn hình vẫn đọc được */
+.an-di {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
+
+/* Thanh nhập liệu */
+.thanh-nhap {
+  display: flex;
+  gap: 10px;
+  padding: 20px 24px;
+}
+
+.thanh-nhap input {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font: inherit;
+}
+
+.thanh-nhap button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  background: var(--tim);
+  color: #FFFFFF;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Danh sách công việc */
+.danh-sach {
+  list-style: none;
+  margin: 0;
+  padding: 0 24px;
+}
+
+.danh-sach li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px dashed var(--vien-dong);
+  cursor: pointer;
+}
+
+/* Ô đánh dấu vuông bo góc */
+.o-kiem {
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+  border: 2px solid var(--xam);
+  border-radius: 4px;
+}
+
+.ten-viec {
+  flex: 1;
+}
+
+/* Trạng thái hoàn thành */
+li.done .o-kiem {
+  background: var(--tim);
+  border-color: var(--tim);
+}
+
+li.done .ten-viec {
+  text-decoration: line-through;
+  color: var(--xam);
+}
+
+/* Nút Xoá */
+.nut-xoa {
+  padding: 5px 12px;
+  border: none;
+  border-radius: 6px;
+  background: var(--nen-xoa);
+  color: var(--chu-xoa);
+  font: inherit;
+  cursor: pointer;
+}
+
+/* Chân danh sách */
+.chan-trang {
+  margin: 0;
+  padding: 16px 24px;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+/* Viền khi dùng phím Tab */
+input:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--tim);
+  outline-offset: 2px;
+}
+
+/* Màn hình nhỏ: thanh nhập xếp dọc */
+@media (max-width: 480px) {
+  .thanh-nhap {
+    flex-direction: column;
+  }
+}
