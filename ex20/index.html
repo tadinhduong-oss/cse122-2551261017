@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phòng thí nghiệm hiệu ứng ảnh</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Bộ lọc SVG cho hiệu ứng gợn sóng (Wave), dùng trong CSS bằng filter: url(#song) -->
+  <svg class="an-di" aria-hidden="true">
+    <filter id="song">
+      <feTurbulence type="turbulence" baseFrequency="0.02 0.06" numOctaves="2" result="nhieu"></feTurbulence>
+      <feDisplacementMap in="SourceGraphic" in2="nhieu" scale="14"></feDisplacementMap>
+    </filter>
+  </svg>
+
+  <main>
+    <!-- Khung trưng bày ảnh -->
+    <figure class="khung-anh">
+      <img src="images/hoahong.gif" alt="Hoa hồng" id="anh" class="hu-gray">
+      <figcaption>Special For You</figcaption>
+    </figure>
+
+    <!-- aria-label: đọc tên nhóm nút cho trình đọc màn hình -->
+    <div class="thanh-nut" id="thanh-nut" aria-label="Chọn hiệu ứng ảnh">
+      <!-- data-hieu-ung: tên hiệu ứng, JS ghép thành class "hu-..." cho ảnh -->
+      <button type="button" data-hieu-ung="gray" class="dang-chon" aria-pressed="true">Gray</button>
+      <button type="button" data-hieu-ung="xray" aria-pressed="false">Xray</button>
+      <button type="button" data-hieu-ung="invert" aria-pressed="false">Invert</button>
+      <button type="button" data-hieu-ung="fliph" aria-pressed="false">FlipH</button>
+      <button type="button" data-hieu-ung="flipv" aria-pressed="false">FlipV</button>
+      <button type="button" data-hieu-ung="glow" aria-pressed="false">Glow</button>
+      <button type="button" data-hieu-ung="shadow" aria-pressed="false">Shadow</button>
+      <button type="button" data-hieu-ung="bold-shadow" aria-pressed="false">Bold Shadow</button>
+      <button type="button" data-hieu-ung="dropshadow" aria-pressed="false">DropShadow</button>
+      <button type="button" data-hieu-ung="blur" aria-pressed="false">Blur</button>
+      <button type="button" data-hieu-ung="wave" aria-pressed="false">Wave</button>
+      <button type="button" data-hieu-ung="mask" aria-pressed="false">Mask</button>
+      <button type="button" data-hieu-ung="alpha" aria-pressed="false">Alpha</button>
+    </div>
+  </main>
+
+  <!-- ===== PHẦN 6: tương tác (xong thì nhắn "20 xong tương tác") =====
+       Đề bài 20 không có thư mục js/, nên code JS đặt ngay tại đây -->
+  <script>
+    const anh = document.getElementById('anh');
+    const thanhNut = document.getElementById('thanh-nut');
+
+    // Một sự kiện cho cả thanh nút
+    thanhNut.addEventListener('click', function (suKien) {
+      const nut = suKien.target.closest('button');
+      if (!nut) {
+        return;
+      }
+
+      // Mẫu: đổi hiệu ứng ảnh bằng cách đặt lại class, ví dụ "hu-blur"
+      anh.className = 'hu-' + nut.dataset.hieuUng;
+
+      // TODO 6: chuyển màu xanh sang nút vừa bấm:
+      // - bỏ class 'dang-chon' và đặt aria-pressed="false" cho TẤT CẢ nút
+      //   (thanhNut.querySelectorAll('button').forEach(...))
+      // - thêm class 'dang-chon' và aria-pressed="true" cho nút vừa bấm
+    });
+  </script>
+</body>
+</html>
