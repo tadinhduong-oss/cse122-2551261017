@@ -22,6 +22,7 @@ Repository chứa các bài tập môn CSE122. Mỗi bài nằm trong một thư
 | `ex14` | Trang chuyên đề "6 kỳ quan thiên nhiên Việt Nam" |
 | `ex15` | Ứng dụng Máy tính bỏ túi đơn giản (Calculator) |
 | `ex16` | Ứng dụng Quản lý danh sách việc cần làm (To-do List) |
+| `ex17` | Kiểm tra dữ liệu biểu mẫu đăng ký bằng JavaScript (Form Validation) |
 
 ## Cấu trúc mỗi bài
 
@@ -99,6 +100,14 @@ exNN/
 - Bấm vào dòng để đánh dấu hoàn thành, bấm Xoá để xoá việc
 - Tự đếm "Còn X việc chưa hoàn thành", có `aria-live` cho trình đọc màn hình
 - Màu dùng biến CSS trong `:root`, thanh nhập xếp dọc trên màn hình nhỏ
+
+## Bài 17 - Kiểm tra biểu mẫu đăng ký
+
+- Form 4 ô: Họ và tên, Email, Mật khẩu, Xác nhận mật khẩu (`novalidate` để JavaScript tự kiểm tra)
+- Mỗi ô có một hàm kiểm tra riêng, trả về lý do sai hoặc chuỗi rỗng nếu hợp lệ
+- Kiểm tra ngay khi gõ (sự kiện `input`) và kiểm tra cả 4 ô khi bấm Đăng ký
+- Ô sai: viền đỏ, nền hồng, thông báo "✗ lý do"; ô đúng: viền xanh, thông báo "✓ Hợp lệ"
+- Có `aria-invalid`, `aria-describedby`, `aria-live`; con trỏ nhảy về ô sai đầu tiên
 
 ## Công nghệ
 
