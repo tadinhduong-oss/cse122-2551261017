@@ -39,10 +39,13 @@ body {
 }
 
 
-/* ===== PHẦN 3: tiêu đề (xong thì nhắn "19 xong tiêu đề") ===== */
-
-/* TODO 3: .cot-chu h1 - màu var(--vang-dong), cỡ 28px, margin-top 0,
-   text-shadow kép, ví dụ: 1px 1px 0 #7a5c00, 3px 3px 6px rgba(0,0,0,0.3) */
+/* Tiêu đề vàng đồng, bóng đổ kép: lớp sát tạo khối nổi, lớp mờ tạo bóng */
+.cot-chu h1 {
+  margin-top: 0;
+  color: var(--vang-dong);
+  font-size: 28px;
+  text-shadow: 1px 1px 0 #7a5c00, 3px 3px 6px rgba(0, 0, 0, 0.3);
+}
 
 
 /* ===== PHẦN 4: khung nội dung (xong thì nhắn "19 xong khung") ===== */
