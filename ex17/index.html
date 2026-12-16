@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đăng ký tài khoản</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main>
+    <!-- novalidate: tắt kiểm tra sẵn của trình duyệt, để JavaScript tự kiểm tra -->
+    <form class="the-dk" id="form-dk" novalidate>
+      <header>
+        <h1>Đăng ký tài khoản</h1>
+        <p>Dữ liệu được kiểm tra bằng JavaScript trước khi gửi.</p>
+      </header>
+
+      <!-- Trường mẫu: nhãn, ô nhập, dòng thông báo -->
+      <div class="truong">
+        <label for="ho-ten">Họ và tên</label>
+        <input type="text" id="ho-ten" autocomplete="name" aria-describedby="tb-ho-ten">
+        <div class="tb" id="tb-ho-ten" aria-live="polite"></div>
+      </div>
+
+      <div class="truong">
+        <label for="email">Email</label>
+        <input type="email" id="email" autocomplete="email" aria-describedby="tb-email">
+        <div class="tb" id="tb-email" aria-live="polite"></div>
+      </div>
+
+      <div class="truong">
+        <label for="mat-khau">Mật khẩu</label>
+        <input type="password" id="mat-khau" autocomplete="new-password" aria-describedby="tb-mat-khau">
+        <div class="tb" id="tb-mat-khau" aria-live="polite"></div>
+      </div>
+
+      <div class="truong">
+        <label for="xac-nhan">Xác nhận mật khẩu</label>
+        <input type="password" id="xac-nhan" autocomplete="new-password" aria-describedby="tb-xac-nhan">
+        <div class="tb" id="tb-xac-nhan" aria-live="polite"></div>
+      </div>
+
+      <button type="submit">Đăng ký</button>
+    </form>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
