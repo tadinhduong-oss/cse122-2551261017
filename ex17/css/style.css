@@ -1,0 +1,117 @@
+/* Màu dùng chung */
+:root {
+  --cam: #c2410c;
+  --do: #dc2626;
+  --nen-do: #fef2f2;
+  --xanh: #16a34a;
+  --vien-the: #fed7aa;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 32px 16px;
+  background: #fff7ed;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Khung biểu mẫu (mẫu) */
+.the-dk {
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 28px 32px;
+  border: 1px solid var(--vien-the);
+  border-radius: 12px;
+  background: #FFFFFF;
+}
+
+header h1 {
+  margin: 0 0 4px;
+  color: var(--cam);
+  font-size: 24px;
+}
+
+header p {
+  margin: 0 0 20px;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+/* Mỗi trường: nhãn, ô nhập, thông báo */
+.truong {
+  margin-bottom: 16px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+input {
+  display: block;
+  width: 100%;
+  padding: 10px 12px;
+  border: 2px solid #d1d5db;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 15px;
+}
+
+/* Trạng thái lỗi / hợp lệ */
+input.loi {
+  border: 2px solid var(--do);
+  background: var(--nen-do);
+}
+
+input.ok {
+  border: 2px solid var(--xanh);
+  background: #ffffff;
+}
+
+/* Dòng thông báo dưới ô */
+.tb {
+  min-height: 18px;
+  margin-top: 4px;
+  font-size: 13px;
+}
+
+.tb.loi {
+  color: var(--do);
+}
+
+.tb.ok {
+  color: var(--xanh);
+}
+
+/* Nút Đăng ký */
+button[type="submit"] {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: var(--cam);
+  color: #FFFFFF;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Viền khi dùng phím Tab */
+input:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--cam);
+  outline-offset: 2px;
+}
+
+/* Màn hình nhỏ */
+@media (max-width: 480px) {
+  .the-dk {
+    padding: 20px;
+  }
+}
