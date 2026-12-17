@@ -1,0 +1,83 @@
+/* Màu dùng chung */
+:root {
+  --do: #C62828;
+  --do-dam: #8E0000;
+  --vang: #fff3b0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+}
+
+/* Bản đồ 4 vùng: banner trải 3 cột, hàng dưới là menu - nội dung - quảng cáo */
+.cong {
+  display: grid;
+  grid-template-columns: 200px 1fr 160px;
+  grid-template-rows: auto 1fr;
+  grid-template-areas:
+    "banner banner banner"
+    "menu   main   qc";
+  min-height: 100vh;
+}
+
+.banner {
+  grid-area: banner;
+}
+
+.menu {
+  grid-area: menu;
+}
+
+.chinh {
+  grid-area: main;
+}
+
+.qc {
+  grid-area: qc;
+}
+
+
+/* ===== PHẦN 3: banner (xong thì nhắn "21 xong banner") ===== */
+
+/* TODO 3a: .banner - display flex, align-items center, gap 12px, padding 12px 20px,
+   nền var(--do) kèm ảnh: background: var(--do) url("../images/Nen_banner.jpg") center / cover;
+   chữ trắng */
+
+/* TODO 3b: .banner h1 - margin 0, cỡ 22px */
+
+
+/* ===== PHẦN 4: menu dọc (xong thì nhắn "21 xong menu") ===== */
+
+/* TODO 4a: .menu - nền chuyển sắc: linear-gradient(var(--do), var(--do-dam)), padding 12px 0 */
+
+/* TODO 4b: .menu ul - bỏ dấu chấm (list-style none), margin 0, padding 0
+   .menu a - display block, padding 10px 16px, chữ trắng, cỡ 14px, bỏ gạch chân
+   .menu a:hover và .menu a:focus-visible - nền rgba(255,255,255,0.15) */
+
+
+/* ===== PHẦN 5: nội dung chính và quảng cáo (xong thì nhắn "21 xong nội dung") ===== */
+
+/* TODO 5a: .chinh - padding 20px, nền trắng
+   .chinh h2 - màu var(--do), margin-top 0 */
+
+/* TODO 5b: .hop-vang - nền var(--vang), bo góc 6px, padding 10px 32px,
+   các li nằm ngang: display flex, gap 28px */
+
+/* TODO 5c: .hop-trang - viền 1px solid #ddd, bo góc 6px, padding 16px, margin-top 16px
+   .giua - text-align center (căn giữa 2 dòng chào) */
+
+/* TODO 5d: .qc - padding 12px, display flex, flex-direction column, gap 12px
+   .qc img - rộng 100% */
+
+
+/* ===== PHẦN 6: màn hình nhỏ (xong thì nhắn "21 xong mobile") ===== */
+
+/* TODO 6: @media (max-width: 700px): .cong còn 1 cột:
+   grid-template-columns: 1fr;
+   grid-template-areas: "banner" "menu" "main" "qc"; */
