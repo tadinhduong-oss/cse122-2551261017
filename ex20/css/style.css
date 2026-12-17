@@ -1,0 +1,94 @@
+/* Màu dùng chung */
+:root {
+  --nen-toi: #1c2226;
+  --xanh: #0d6efd;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 32px 16px;
+  background: #11161a;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+main {
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+/* Ẩn khối SVG (chỉ dùng để chứa bộ lọc) */
+.an-di {
+  position: absolute;
+  width: 0;
+  height: 0;
+}
+
+/* Khung trưng bày ảnh nền tối */
+.khung-anh {
+  margin: 0 auto 20px;
+  padding: 20px 24px;
+  max-width: 420px;
+  background: var(--nen-toi);
+  border-radius: 12px;
+  text-align: center;
+}
+
+/* Ảnh chuyển hiệu ứng mượt khi đổi class */
+.khung-anh img {
+  display: block;
+  max-width: 100%;
+  margin: 0 auto 8px;
+  transition: filter 0.4s, transform 0.4s, opacity 0.4s;
+}
+
+/* Chữ ánh kim: nền chuyển sắc vàng, chỉ hiện ở phần chữ */
+.khung-anh figcaption {
+  font-size: 26px;
+  font-style: italic;
+  background: linear-gradient(90deg, #f7e27c, #c9a227, #fff3b0);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+
+/* ===== PHẦN 3: thanh nút (xong thì nhắn "20 xong nút") ===== */
+
+/* TODO 3a: .thanh-nut - display flex, flex-wrap wrap, justify-content center, gap 8px */
+
+/* TODO 3b: .thanh-nut button - padding 6px 14px, nền #2b3238, chữ #e5e7eb,
+   viền 1px solid #3b444b, bo góc 6px, cursor pointer, transition background 0.2s */
+
+/* TODO 3c: .thanh-nut button.dang-chon - nền var(--xanh), viền var(--xanh), chữ trắng
+   .thanh-nut button:focus-visible - outline 2px solid var(--xanh), outline-offset 2px */
+
+
+/* ===== PHẦN 4: hiệu ứng filter (xong thì nhắn "20 xong filter") ===== */
+
+/* Mẫu: hiệu ứng mặc định Gray */
+.hu-gray {
+  filter: grayscale(1);
+}
+
+/* TODO 4: viết class cho các hiệu ứng:
+   .hu-xray        filter: grayscale(1) invert(1)
+   .hu-invert      filter: invert(1)
+   .hu-glow        filter: drop-shadow(0 0 12px #ffd54f)
+   .hu-shadow      filter: drop-shadow(6px 6px 4px rgba(0,0,0,0.6))
+   .hu-bold-shadow filter: drop-shadow(10px 10px 0 #000)
+   .hu-dropshadow  filter: drop-shadow(0 12px 16px rgba(13,110,253,0.7))
+   .hu-blur        filter: blur(4px)
+   .hu-alpha       opacity: 0.4 */
+
+
+/* ===== PHẦN 5: lật ảnh, gợn sóng, mặt nạ (xong thì nhắn "20 xong lật ảnh") ===== */
+
+/* TODO 5:
+   .hu-fliph  transform: scaleX(-1)
+   .hu-flipv  transform: scaleY(-1)
+   .hu-wave   filter: url(#song)
+   .hu-mask   -webkit-mask-image và mask-image: radial-gradient(circle, #000 45%, transparent 70%) */
