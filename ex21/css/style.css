@@ -61,11 +61,31 @@ body {
 
 /* ===== PHẦN 4: menu dọc (xong thì nhắn "21 xong menu") ===== */
 
-/* TODO 4a: .menu - nền chuyển sắc: linear-gradient(var(--do), var(--do-dam)), padding 12px 0 */
+/* Menu dọc nền đỏ chuyển dần sang đỏ đậm */
+.menu {
+  padding: 12px 0;
+  background: linear-gradient(var(--do), var(--do-dam));
+}
 
-/* TODO 4b: .menu ul - bỏ dấu chấm (list-style none), margin 0, padding 0
-   .menu a - display block, padding 10px 16px, chữ trắng, cỡ 14px, bỏ gạch chân
-   .menu a:hover và .menu a:focus-visible - nền rgba(255,255,255,0.15) */
+.menu ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Cả dòng bấm được */
+.menu a {
+  display: block;
+  padding: 10px 16px;
+  color: #fff;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.menu a:hover,
+.menu a:focus-visible {
+  background: rgba(255, 255, 255, 0.15);
+}
 
 
 /* ===== PHẦN 5: nội dung chính và quảng cáo (xong thì nhắn "21 xong nội dung") ===== */
