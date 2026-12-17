@@ -95,15 +95,42 @@ main {
   filter: grayscale(1);
 }
 
-/* TODO 4: viết class cho các hiệu ứng:
-   .hu-xray        filter: grayscale(1) invert(1)
-   .hu-invert      filter: invert(1)
-   .hu-glow        filter: drop-shadow(0 0 12px #ffd54f)
-   .hu-shadow      filter: drop-shadow(6px 6px 4px rgba(0,0,0,0.6))
-   .hu-bold-shadow filter: drop-shadow(10px 10px 0 #000)
-   .hu-dropshadow  filter: drop-shadow(0 12px 16px rgba(13,110,253,0.7))
-   .hu-blur        filter: blur(4px)
-   .hu-alpha       opacity: 0.4 */
+/* X-ray: xám rồi đảo màu, giống phim chụp X-quang */
+.hu-xray {
+  filter: grayscale(1) invert(1);
+}
+
+.hu-invert {
+  filter: invert(1);
+}
+
+/* Glow: quầng sáng vàng quanh ảnh */
+.hu-glow {
+  filter: drop-shadow(0 0 12px #ffd54f);
+}
+
+.hu-shadow {
+  filter: drop-shadow(6px 6px 4px rgba(0, 0, 0, 0.6));
+}
+
+/* Bóng đậm, không nhòe */
+.hu-bold-shadow {
+  filter: drop-shadow(10px 10px 0 #000);
+}
+
+/* Bóng xanh rơi xuống dưới */
+.hu-dropshadow {
+  filter: drop-shadow(0 12px 16px rgba(13, 110, 253, 0.7));
+}
+
+.hu-blur {
+  filter: blur(4px);
+}
+
+/* Alpha: ảnh mờ trong suốt */
+.hu-alpha {
+  opacity: 0.4;
+}
 
 
 /* ===== PHẦN 5: lật ảnh, gợn sóng, mặt nạ (xong thì nhắn "20 xong lật ảnh") ===== */
