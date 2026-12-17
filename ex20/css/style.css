@@ -56,15 +56,36 @@ main {
 }
 
 
-/* ===== PHẦN 3: thanh nút (xong thì nhắn "20 xong nút") ===== */
+/* Thanh nút: tự xuống dòng khi hết chỗ, căn giữa */
+.thanh-nut {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
 
-/* TODO 3a: .thanh-nut - display flex, flex-wrap wrap, justify-content center, gap 8px */
+.thanh-nut button {
+  padding: 6px 14px;
+  background: #2b3238;
+  color: #e5e7eb;
+  border: 1px solid #3b444b;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
 
-/* TODO 3b: .thanh-nut button - padding 6px 14px, nền #2b3238, chữ #e5e7eb,
-   viền 1px solid #3b444b, bo góc 6px, cursor pointer, transition background 0.2s */
+/* Nút đang chọn tô xanh */
+.thanh-nut button.dang-chon {
+  background: var(--xanh);
+  border-color: var(--xanh);
+  color: #fff;
+}
 
-/* TODO 3c: .thanh-nut button.dang-chon - nền var(--xanh), viền var(--xanh), chữ trắng
-   .thanh-nut button:focus-visible - outline 2px solid var(--xanh), outline-offset 2px */
+/* Viền sáng khi dùng phím Tab */
+.thanh-nut button:focus-visible {
+  outline: 2px solid var(--xanh);
+  outline-offset: 2px;
+}
 
 
 /* ===== PHẦN 4: hiệu ứng filter (xong thì nhắn "20 xong filter") ===== */
