@@ -43,13 +43,20 @@ body {
 }
 
 
-/* ===== PHẦN 3: banner (xong thì nhắn "21 xong banner") ===== */
+/* Banner: logo và tiêu đề nằm ngang, nền đỏ kèm ảnh nền */
+.banner {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 20px;
+  background: var(--do) url("../images/Nen_banner.jpg") center / cover;
+  color: #fff;
+}
 
-/* TODO 3a: .banner - display flex, align-items center, gap 12px, padding 12px 20px,
-   nền var(--do) kèm ảnh: background: var(--do) url("../images/Nen_banner.jpg") center / cover;
-   chữ trắng */
-
-/* TODO 3b: .banner h1 - margin 0, cỡ 22px */
+.banner h1 {
+  margin: 0;
+  font-size: 22px;
+}
 
 
 /* ===== PHẦN 4: menu dọc (xong thì nhắn "21 xong menu") ===== */
