@@ -38,11 +38,19 @@ h1 span {
 }
 
 
-/* ===== PHẦN 3: khung 2 cột (xong thì nhắn "18 xong bố cục") ===== */
+/* Khung 2 cột: chữ chiếm 2 phần, ảnh chiếm 1 phần */
+.cot-bai {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+}
 
-/* TODO 3a: .cot-bai - display grid, grid-template-columns 2fr 1fr, gap 24px */
-
-/* TODO 3b: .cot-bai img - rộng 100%, display block, bo góc 8px */
+/* Ảnh vừa khít cột, bo góc */
+.cot-bai img {
+  display: block;
+  width: 100%;
+  border-radius: 8px;
+}
 
 
 /* ===== PHẦN 4: chữ cái đầu to (xong thì nhắn "18 xong chữ đầu") ===== */
