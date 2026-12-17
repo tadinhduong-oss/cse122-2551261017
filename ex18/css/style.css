@@ -53,10 +53,15 @@ h1 span {
 }
 
 
-/* ===== PHẦN 4: chữ cái đầu to (xong thì nhắn "18 xong chữ đầu") ===== */
-
-/* TODO 4: .cot-bai p:first-of-type::first-letter -
-   float left, màu var(--cam), cỡ 3rem, line-height 1, margin-right 6px, chữ đậm */
+/* Chữ cái đầu đoạn văn đầu tiên: to, màu cam, nằm lọt vào các dòng */
+.cot-bai p:first-of-type::first-letter {
+  float: left;
+  margin-right: 6px;
+  color: var(--cam);
+  font-size: 3rem;
+  font-weight: bold;
+  line-height: 1;
+}
 
 
 /* ===== PHẦN 5: hộp phụ (xong thì nhắn "18 xong hộp") ===== */
