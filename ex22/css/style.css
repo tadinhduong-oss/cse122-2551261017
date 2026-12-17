@@ -77,16 +77,41 @@ body {
 
 /* ===== PHẦN 4: nút gạt (xong thì nhắn "22 xong nút gạt") ===== */
 
-/* TODO 4a: .cong-gat - position relative, rộng 64px, cao 32px,
-   bo góc 16px (hình viên thuốc), không viền, nền #cbd5e1, cursor pointer */
+/* Nút gạt hình viên thuốc */
+.cong-gat {
+  position: relative;
+  width: 64px;
+  height: 32px;
+  border: none;
+  border-radius: 16px;
+  background: #cbd5e1;
+  cursor: pointer;
+}
 
-/* TODO 4b: .cham - position absolute, top 4px, left 4px,
-   rộng 24px, cao 24px, bo tròn 50%, nền #ffffff */
+/* Chấm tròn trắng, nằm bên trái khi ở chế độ Sáng */
+.cham {
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #ffffff;
+}
 
-/* TODO 4c: body.toi .cong-gat - nền var(--nhan)
-   body.toi .cham - dịch sang phải: transform translateX(32px) */
+/* Chế độ Tối: nút đổi màu, chấm trượt sang phải */
+body.toi .cong-gat {
+  background: var(--nhan);
+}
 
-/* TODO 4d: .cong-gat:focus-visible - outline 2px solid var(--nhan), outline-offset 3px */
+body.toi .cham {
+  transform: translateX(32px);
+}
+
+.cong-gat:focus-visible {
+  outline: 2px solid var(--nhan);
+  outline-offset: 3px;
+}
 
 
 /* ===== PHẦN 5: chuyển màu mượt (xong thì nhắn "22 xong hiệu ứng") ===== */
