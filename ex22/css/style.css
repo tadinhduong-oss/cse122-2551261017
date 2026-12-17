@@ -1,0 +1,68 @@
+/* Bảng màu chế độ Sáng (mặc định) */
+:root {
+  --nen: #ffffff;
+  --chu: #0f172a;
+  --the: #f1f5f9;
+  --vien: #e2e8f0;
+  --nhan: #2563eb;
+}
+
+/* Chế độ Tối: chỉ ghi đè giá trị biến, mọi chỗ dùng biến tự đổi màu */
+body.toi {
+  --nen: #0f172a;
+  --chu: #e2e8f0;
+  --the: #1e293b;
+  --vien: #334155;
+  --nhan: #60a5fa;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Body dùng biến, nên đổi biến là đổi màu cả trang */
+body {
+  margin: 0;
+  background: var(--nen);
+  color: var(--chu);
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+
+/* ===== PHẦN 3: bố cục (xong thì nhắn "22 xong bố cục") ===== */
+
+/* TODO 3a: .thanh-dau - display flex, justify-content space-between,
+   align-items center, padding 16px 24px, viền dưới 1px solid var(--vien) */
+
+/* TODO 3b: .thanh-dau h1 - margin 0, cỡ 22px */
+
+/* TODO 3c: .noi-dung - max-width 720px, margin 0 auto, padding 24px */
+
+/* TODO 3d: .the - nền var(--the), viền 1px solid var(--vien), bo góc 10px,
+   padding 16px 20px, margin-bottom 16px
+   .the h2 - màu var(--nhan), cỡ 17px, margin 0 0 6px
+   .the p - margin 0, cỡ 14px */
+
+/* TODO 3e: .trang-thai - cỡ 13px, opacity 0.8 */
+
+
+/* ===== PHẦN 4: nút gạt (xong thì nhắn "22 xong nút gạt") ===== */
+
+/* TODO 4a: .cong-gat - position relative, rộng 64px, cao 32px,
+   bo góc 16px (hình viên thuốc), không viền, nền #cbd5e1, cursor pointer */
+
+/* TODO 4b: .cham - position absolute, top 4px, left 4px,
+   rộng 24px, cao 24px, bo tròn 50%, nền #ffffff */
+
+/* TODO 4c: body.toi .cong-gat - nền var(--nhan)
+   body.toi .cham - dịch sang phải: transform translateX(32px) */
+
+/* TODO 4d: .cong-gat:focus-visible - outline 2px solid var(--nhan), outline-offset 3px */
+
+
+/* ===== PHẦN 5: chuyển màu mượt (xong thì nhắn "22 xong hiệu ứng") ===== */
+
+/* TODO 5: thêm transition cho:
+   - body, .the: background-color 0.4s, color 0.4s, border-color 0.4s
+   - .cong-gat: background-color 0.3s
+   - .cham: transform 0.3s */
