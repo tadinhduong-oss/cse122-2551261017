@@ -29,21 +29,50 @@ body {
 }
 
 
-/* ===== PHẦN 3: bố cục (xong thì nhắn "22 xong bố cục") ===== */
+/* Thanh đầu: tiêu đề bên trái, nút gạt bên phải */
+.thanh-dau {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 24px;
+  border-bottom: 1px solid var(--vien);
+}
 
-/* TODO 3a: .thanh-dau - display flex, justify-content space-between,
-   align-items center, padding 16px 24px, viền dưới 1px solid var(--vien) */
+.thanh-dau h1 {
+  margin: 0;
+  font-size: 22px;
+}
 
-/* TODO 3b: .thanh-dau h1 - margin 0, cỡ 22px */
+.noi-dung {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px;
+}
 
-/* TODO 3c: .noi-dung - max-width 720px, margin 0 auto, padding 24px */
+/* Thẻ nội dung dùng biến màu */
+.the {
+  background: var(--the);
+  border: 1px solid var(--vien);
+  border-radius: 10px;
+  padding: 16px 20px;
+  margin-bottom: 16px;
+}
 
-/* TODO 3d: .the - nền var(--the), viền 1px solid var(--vien), bo góc 10px,
-   padding 16px 20px, margin-bottom 16px
-   .the h2 - màu var(--nhan), cỡ 17px, margin 0 0 6px
-   .the p - margin 0, cỡ 14px */
+.the h2 {
+  margin: 0 0 6px;
+  color: var(--nhan);
+  font-size: 17px;
+}
 
-/* TODO 3e: .trang-thai - cỡ 13px, opacity 0.8 */
+.the p {
+  margin: 0;
+  font-size: 14px;
+}
+
+.trang-thai {
+  font-size: 13px;
+  opacity: 0.8;
+}
 
 
 /* ===== PHẦN 4: nút gạt (xong thì nhắn "22 xong nút gạt") ===== */
