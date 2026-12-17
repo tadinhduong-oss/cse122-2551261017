@@ -1,0 +1,63 @@
+/* Màu dùng chung */
+:root {
+  --cam: #E65100;
+  --xanh-la: #2E7D32;
+  --nen-xanh: #f4fbf4;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 32px 16px;
+  font-family: "Times New Roman", Times, serif;
+  line-height: 1.7;
+  color: #333;
+  background: #fffdf7;
+}
+
+.trang {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Tiêu đề 2 dòng: dòng trên lớn và đậm */
+h1 {
+  margin: 0 0 16px;
+  color: var(--cam);
+  font-size: 30px;
+}
+
+/* Dòng dưới xuống hàng, nhỏ hơn và không đậm */
+h1 span {
+  display: block;
+  font-size: 0.6em;
+  font-weight: 400;
+}
+
+
+/* ===== PHẦN 3: khung 2 cột (xong thì nhắn "18 xong bố cục") ===== */
+
+/* TODO 3a: .cot-bai - display grid, grid-template-columns 2fr 1fr, gap 24px */
+
+/* TODO 3b: .cot-bai img - rộng 100%, display block, bo góc 8px */
+
+
+/* ===== PHẦN 4: chữ cái đầu to (xong thì nhắn "18 xong chữ đầu") ===== */
+
+/* TODO 4: .cot-bai p:first-of-type::first-letter -
+   float left, màu var(--cam), cỡ 3rem, line-height 1, margin-right 6px, chữ đậm */
+
+
+/* ===== PHẦN 5: hộp phụ (xong thì nhắn "18 xong hộp") ===== */
+
+/* TODO 5a: .hop-phu - viền 2px solid var(--xanh-la), nền var(--nen-xanh),
+   bo góc 8px, padding 12px 20px, margin-top 24px */
+
+/* TODO 5b: .hop-phu h2 - màu var(--xanh-la), in nghiêng, cỡ 20px */
+
+/* TODO 5c: .hop-phu ul - columns: 2 (chia danh sách thành 2 cột) */
+
+/* TODO 5d: màn hình dưới 600px: .cot-bai còn 1 cột, .hop-phu ul còn 1 cột */
