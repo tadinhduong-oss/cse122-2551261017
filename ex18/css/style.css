@@ -64,13 +64,33 @@ h1 span {
 }
 
 
-/* ===== PHẦN 5: hộp phụ (xong thì nhắn "18 xong hộp") ===== */
+/* Hộp phụ "Hương vị miền Nam": viền xanh lá, nền xanh nhạt */
+.hop-phu {
+  margin-top: 24px;
+  padding: 12px 20px;
+  background: var(--nen-xanh);
+  border: 2px solid var(--xanh-la);
+  border-radius: 8px;
+}
 
-/* TODO 5a: .hop-phu - viền 2px solid var(--xanh-la), nền var(--nen-xanh),
-   bo góc 8px, padding 12px 20px, margin-top 24px */
+.hop-phu h2 {
+  color: var(--xanh-la);
+  font-size: 20px;
+  font-style: italic;
+}
 
-/* TODO 5b: .hop-phu h2 - màu var(--xanh-la), in nghiêng, cỡ 20px */
+/* Danh sách món ăn chia thành 2 cột */
+.hop-phu ul {
+  columns: 2;
+}
 
-/* TODO 5c: .hop-phu ul - columns: 2 (chia danh sách thành 2 cột) */
+/* Màn hình hẹp: chữ và ảnh xếp chồng, danh sách còn 1 cột */
+@media (max-width: 600px) {
+  .cot-bai {
+    grid-template-columns: 1fr;
+  }
 
-/* TODO 5d: màn hình dưới 600px: .cot-bai còn 1 cột, .hop-phu ul còn 1 cột */
+  .hop-phu ul {
+    columns: 1;
+  }
+}
