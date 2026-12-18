@@ -1,0 +1,5 @@
+/* Ảnh 3 thẻ cao bằng nhau, tự cắt cho vừa khung mà không méo */
+.card-img-top {
+  height: 180px;
+  object-fit: cover;
+}
