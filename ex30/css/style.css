@@ -1,0 +1,10 @@
+/* Thanh bên cố định rộng 230px, cột nội dung chiếm phần còn lại */
+.sidebar {
+  width: 230px;
+}
+
+/* Thanh tiến độ mảnh, cao 6px, cách con số phía trên */
+.progress {
+  --bs-progress-height: 6px;
+  margin-top: 0.75rem;
+}
