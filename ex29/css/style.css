@@ -1,0 +1,6 @@
+/* Giữ mỗi ô trên một dòng: màn hình hẹp thì bảng cuộn ngang
+   trong .table-responsive thay vì bóp chữ xuống nhiều dòng */
+.table th,
+.table td {
+  white-space: nowrap;
+}
