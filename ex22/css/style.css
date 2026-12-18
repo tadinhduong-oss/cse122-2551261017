@@ -116,7 +116,17 @@ body.toi .cham {
 
 /* ===== PHẦN 5: chuyển màu mượt (xong thì nhắn "22 xong hiệu ứng") ===== */
 
-/* TODO 5: thêm transition cho:
-   - body, .the: background-color 0.4s, color 0.4s, border-color 0.4s
-   - .cong-gat: background-color 0.3s
-   - .cham: transform 0.3s */
+/* Đổi chế độ thì màu nền, chữ, viền chuyển dần thay vì đổi giật */
+body,
+.the {
+  transition: background-color 0.4s, color 0.4s, border-color 0.4s;
+}
+
+.cong-gat {
+  transition: background-color 0.3s;
+}
+
+/* Chấm tròn trượt mượt sang phải / trái */
+.cham {
+  transition: transform 0.3s;
+}
