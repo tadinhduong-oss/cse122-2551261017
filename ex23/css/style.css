@@ -1,0 +1,64 @@
+/* Màu dùng chung */
+:root {
+  --chu: #1f2937;
+  --chu-phu: #6b7280;
+  --nen: #f8fafc;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 32px 16px;
+  background: var(--nen);
+  color: var(--chu);
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.trang {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+/* Tiêu đề căn giữa */
+.dau-trang {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.dau-trang h1 {
+  margin: 0 0 6px;
+  font-size: 26px;
+}
+
+.dau-trang p {
+  margin: 0;
+  color: var(--chu-phu);
+  font-size: 14px;
+}
+
+/* Lưới 3 cột đều nhau */
+.luoi-anh {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+/* Ô ảnh: bo góc, đổ bóng mềm, cắt phần ảnh tràn ra ngoài */
+.o-anh {
+  position: relative;
+  margin: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+/* Ảnh cao 180px, tự cắt cho vừa khung mà không méo */
+.o-anh img {
+  display: block;
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
