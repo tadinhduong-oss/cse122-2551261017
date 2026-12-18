@@ -135,8 +135,23 @@ main {
 
 /* ===== PHẦN 5: lật ảnh, gợn sóng, mặt nạ (xong thì nhắn "20 xong lật ảnh") ===== */
 
-/* TODO 5:
-   .hu-fliph  transform: scaleX(-1)
-   .hu-flipv  transform: scaleY(-1)
-   .hu-wave   filter: url(#song)
-   .hu-mask   -webkit-mask-image và mask-image: radial-gradient(circle, #000 45%, transparent 70%) */
+/* Lật ảnh theo chiều ngang (gương) */
+.hu-fliph {
+  transform: scaleX(-1);
+}
+
+/* Lật ảnh theo chiều dọc (lộn ngược) */
+.hu-flipv {
+  transform: scaleY(-1);
+}
+
+/* Gợn sóng: dùng bộ lọc SVG #song khai báo trong HTML */
+.hu-wave {
+  filter: url(#song);
+}
+
+/* Mặt nạ: chỉ giữ phần giữa ảnh, mờ dần ra mép */
+.hu-mask {
+  -webkit-mask-image: radial-gradient(circle, #000 45%, transparent 70%);
+  mask-image: radial-gradient(circle, #000 45%, transparent 70%);
+}
