@@ -90,17 +90,48 @@ body {
 
 /* ===== PHẦN 5: nội dung chính và quảng cáo (xong thì nhắn "21 xong nội dung") ===== */
 
-/* TODO 5a: .chinh - padding 20px, nền trắng
-   .chinh h2 - màu var(--do), margin-top 0 */
+.chinh {
+  padding: 20px;
+  background: #fff;
+}
 
-/* TODO 5b: .hop-vang - nền var(--vang), bo góc 6px, padding 10px 32px,
-   các li nằm ngang: display flex, gap 28px */
+.chinh h2 {
+  margin-top: 0;
+  color: var(--do);
+}
 
-/* TODO 5c: .hop-trang - viền 1px solid #ddd, bo góc 6px, padding 16px, margin-top 16px
-   .giua - text-align center (căn giữa 2 dòng chào) */
+/* Hộp vàng: 3 mục bài tập nằm ngang */
+.hop-vang {
+  display: flex;
+  gap: 28px;
+  padding: 10px 32px;
+  background: var(--vang);
+  border-radius: 6px;
+}
 
-/* TODO 5d: .qc - padding 12px, display flex, flex-direction column, gap 12px
-   .qc img - rộng 100% */
+.hop-trang {
+  margin-top: 16px;
+  padding: 16px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+/* Căn giữa 2 dòng chào */
+.giua {
+  text-align: center;
+}
+
+/* Cột quảng cáo: các ảnh xếp dọc, rộng vừa cột */
+.qc {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 12px;
+}
+
+.qc img {
+  width: 100%;
+}
 
 
 /* ===== PHẦN 6: màn hình nhỏ (xong thì nhắn "21 xong mobile") ===== */
