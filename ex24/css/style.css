@@ -133,3 +133,15 @@ body {
   background: var(--tim);
   color: #fff;
 }
+
+/* Màn hình nhỏ: 3 gói xếp thành 1 cột, gói Pro không nhấc cao nữa */
+@media (max-width: 768px) {
+  .bang-gia {
+    grid-template-columns: 1fr;
+  }
+
+  .plan.hot,
+  .plan.hot:hover {
+    transform: none;
+  }
+}
