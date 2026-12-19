@@ -25,6 +25,7 @@ Repository chứa các bài tập môn CSE122. Mỗi bài nằm trong một thư
 | `ex17` | Kiểm tra dữ liệu biểu mẫu đăng ký bằng JavaScript (Form Validation) |
 | `ex19` | Trang địa danh "Mũi Né – Huyền bí và quyến rũ" |
 | `ex29` | Bảng dữ liệu sinh viên & Phân trang (Bootstrap 6) |
+| `ex30` | Bảng điều khiển quản trị Admin Dashboard (Bootstrap 6) |
 
 ## Cấu trúc mỗi bài
 
@@ -126,6 +127,14 @@ exNN/
 - Huy hiệu trạng thái `badge theme-success` (Đạt) và `theme-warning` (Thi lại)
 - Màn hình hẹp: bảng cuộn ngang trong `.table-responsive` (mỗi ô giữ trên một dòng)
 - Thanh phân trang: bấm trang 1, 2, 3 thì lớp `.active` chuyển sang trang đó
+
+## Bài 30 - Admin Dashboard
+
+- Dùng Bootstrap 6.0.0-alpha.2 qua CDN, khung `container-fluid px-0 > row g-0 min-vh-100`
+- Thanh bên tối `bg-inverse` rộng 230px, mục đang chọn tô xanh `bg-primary`
+- 4 thẻ chỉ số `md:col-3`, mỗi thẻ có thanh tiến độ cao 6px (`--bs-progress-height`)
+- Danh sách tiến độ theo chương `list-group-flush` kèm huy hiệu màu
+- Dưới 768px các thẻ chỉ số xếp thành 1 cột
 
 ## Công nghệ
 
