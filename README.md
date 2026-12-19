@@ -23,6 +23,7 @@ Repository chứa các bài tập môn CSE122. Mỗi bài nằm trong một thư
 | `ex15` | Ứng dụng Máy tính bỏ túi đơn giản (Calculator) |
 | `ex16` | Ứng dụng Quản lý danh sách việc cần làm (To-do List) |
 | `ex17` | Kiểm tra dữ liệu biểu mẫu đăng ký bằng JavaScript (Form Validation) |
+| `ex18` | Trang giới thiệu món ăn "Bông điên điển – Món ngon mùa nước nổi" |
 | `ex19` | Trang địa danh "Mũi Né – Huyền bí và quyến rũ" |
 | `ex29` | Bảng dữ liệu sinh viên & Phân trang (Bootstrap 6) |
 | `ex30` | Bảng điều khiển quản trị Admin Dashboard (Bootstrap 6) |
@@ -111,6 +112,14 @@ exNN/
 - Kiểm tra ngay khi gõ (sự kiện `input`) và kiểm tra cả 4 ô khi bấm Đăng ký
 - Ô sai: viền đỏ, nền hồng, thông báo "✗ lý do"; ô đúng: viền xanh, thông báo "✓ Hợp lệ"
 - Có `aria-invalid`, `aria-describedby`, `aria-live`; con trỏ nhảy về ô sai đầu tiên
+
+## Bài 18 - Bông điên điển
+
+- Màu dùng chung khai báo bằng biến CSS: cam `#E65100`, xanh lá `#2E7D32`
+- Bố cục 2 cột bằng CSS Grid (`2fr 1fr`): chữ bên trái, ảnh bo góc bên phải
+- Chữ cái đầu đoạn văn đầu tiên thả lớn (`::first-letter`, `float: left`), màu cam, đậm, cỡ 3rem
+- Hộp phụ "Hương vị miền Nam" viền xanh lá, nền xanh nhạt, danh sách đặc sản chia 2 cột (`columns: 2`)
+- Màn hình nhỏ dưới 600px: bố cục và danh sách dồn về 1 cột
 
 ## Bài 19 - Trang địa danh Mũi Né
 
