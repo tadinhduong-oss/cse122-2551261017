@@ -26,6 +26,7 @@ Repository chứa các bài tập môn CSE122. Mỗi bài nằm trong một thư
 | `ex18` | Trang giới thiệu món ăn "Bông điên điển – Món ngon mùa nước nổi" |
 | `ex19` | Trang địa danh "Mũi Né – Huyền bí và quyến rũ" |
 | `ex22` | Chuyển chế độ Tối / Sáng bằng biến CSS và JavaScript |
+| `ex25` | Trang du lịch CSE.TLU Travel (Bootstrap 6 Navbar & Grid) |
 | `ex29` | Bảng dữ liệu sinh viên & Phân trang (Bootstrap 6) |
 | `ex30` | Bảng điều khiển quản trị Admin Dashboard (Bootstrap 6) |
 
@@ -137,6 +138,14 @@ exNN/
 - Công tắc 64×32 có chấm tròn trượt sang phải khi bật (`translateX`)
 - JavaScript bật/tắt lớp `toi`, cập nhật `aria-checked`, nhãn đọc màn hình và dòng trạng thái
 - Chuyển màu mượt bằng `transition`
+
+## Bài 25 - CSE.TLU Travel
+
+- Dùng Bootstrap 6.0.0-alpha.2 qua CDN, JS nạp dạng module
+- Thanh điều hướng `navbar lg:navbar-expand` nền xanh; màn hình hẹp hiện nút mở menu ngăn kéo (`drawer`)
+- Lưới 12 cột: 3 thẻ địa danh `md:col-4`, màn hình nhỏ tự xếp 1 cột
+- Thẻ `card h-100` cao bằng nhau, ảnh cao 180px cắt vừa khung bằng `object-fit: cover`
+- Chân trang nền tối căn giữa
 
 ## Bài 29 - Bảng kết quả học tập
 
