@@ -27,6 +27,7 @@ Repository chứa các bài tập môn CSE122. Mỗi bài nằm trong một thư
 | `ex19` | Trang địa danh "Mũi Né – Huyền bí và quyến rũ" |
 | `ex22` | Chuyển chế độ Tối / Sáng bằng biến CSS và JavaScript |
 | `ex25` | Trang du lịch CSE.TLU Travel (Bootstrap 6 Navbar & Grid) |
+| `ex26` | Biểu mẫu đăng ký Câu lạc bộ Lập trình Web (Bootstrap 6 Form) |
 | `ex29` | Bảng dữ liệu sinh viên & Phân trang (Bootstrap 6) |
 | `ex30` | Bảng điều khiển quản trị Admin Dashboard (Bootstrap 6) |
 
@@ -146,6 +147,14 @@ exNN/
 - Lưới 12 cột: 3 thẻ địa danh `md:col-4`, màn hình nhỏ tự xếp 1 cột
 - Thẻ `card h-100` cao bằng nhau, ảnh cao 180px cắt vừa khung bằng `object-fit: cover`
 - Chân trang nền tối căn giữa
+
+## Bài 26 - Đăng ký Câu lạc bộ
+
+- Dùng Bootstrap 6.0.0-alpha.2 qua CDN, thẻ biểu mẫu rộng tối đa 720px, căn giữa (`mx-auto`)
+- Các ô nhập `form-field` chia 2 cột `md:col-6`, có ô email, ô chọn lớp, nút chọn kỹ năng (`radio`) và ô cam kết (`check`)
+- Các ô bắt buộc dùng `required`, trình duyệt tự báo lỗi khi bỏ trống
+- JavaScript chặn gửi form, đọc dữ liệu và hiện hộp thông báo xanh "Đăng ký thành công" kèm họ tên, mã SV, lớp, kỹ năng
+- Bấm "Nhập lại" thì xoá dữ liệu và ẩn thông báo
 
 ## Bài 29 - Bảng kết quả học tập
 
