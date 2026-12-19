@@ -57,10 +57,12 @@
       // Mẫu: đổi hiệu ứng ảnh bằng cách đặt lại class, ví dụ "hu-blur"
       anh.className = 'hu-' + nut.dataset.hieuUng;
 
-      // TODO 6: chuyển màu xanh sang nút vừa bấm:
-      // - bỏ class 'dang-chon' và đặt aria-pressed="false" cho TẤT CẢ nút
-      //   (thanhNut.querySelectorAll('button').forEach(...))
-      // - thêm class 'dang-chon' và aria-pressed="true" cho nút vừa bấm
+      // Chuyển màu xanh sang nút vừa bấm: nút đó bật, mọi nút khác tắt
+      thanhNut.querySelectorAll('button').forEach(function (moiNut) {
+        const laNutBam = moiNut === nut;
+        moiNut.classList.toggle('dang-chon', laNutBam);
+        moiNut.setAttribute('aria-pressed', String(laNutBam));
+      });
     });
   </script>
 </body>
