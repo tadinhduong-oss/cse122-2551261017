@@ -106,3 +106,30 @@ body {
   font-weight: 600;
   text-decoration: none;
 }
+
+/* Thẻ nhích lên và đổ bóng khi rê chuột */
+.plan {
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.plan:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
+}
+
+/* Gói Pro ở giữa: viền tím, nhấc cao hơn và bóng tím */
+.plan.hot {
+  border: 2px solid var(--tim);
+  transform: translateY(-10px);
+  box-shadow: 0 16px 32px rgba(79, 70, 229, 0.22);
+}
+
+.plan.hot:hover {
+  transform: translateY(-14px);
+}
+
+/* Nút gói Pro nền tím chữ trắng */
+.plan.hot .nut {
+  background: var(--tim);
+  color: #fff;
+}
