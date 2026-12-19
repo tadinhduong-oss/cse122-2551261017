@@ -29,6 +29,7 @@ Repository chứa các bài tập môn CSE122. Mỗi bài nằm trong một thư
 | `ex25` | Trang du lịch CSE.TLU Travel (Bootstrap 6 Navbar & Grid) |
 | `ex26` | Biểu mẫu đăng ký Câu lạc bộ Lập trình Web (Bootstrap 6 Form) |
 | `ex27` | Danh lam thắng cảnh: thẻ, hộp thoại & accordion (Bootstrap 6) |
+| `ex28` | Khám phá điểm đến: trình chiếu ảnh & tab (Bootstrap 6) |
 | `ex29` | Bảng dữ liệu sinh viên & Phân trang (Bootstrap 6) |
 | `ex30` | Bảng điều khiển quản trị Admin Dashboard (Bootstrap 6) |
 
@@ -163,6 +164,13 @@ exNN/
 - Nút "Chi tiết" mở hộp thoại (`dialog`) dùng chung cho cả 3 thẻ
 - JavaScript bắt sự kiện `show.bs.dialog`, lấy tên và thông tin từ `data-title`, `data-info` của nút vừa bấm để điền vào hộp thoại
 - Khung hỏi đáp dạng accordion bằng `<details name="ac">`: mở mục này thì mục kia tự đóng
+
+## Bài 28 - Khám phá điểm đến
+
+- Dùng Bootstrap 6.0.0-alpha.2 qua CDN, nội dung rộng tối đa 900px
+- Trình chiếu `carousel carousel-overlay` 3 ảnh tự chạy, có chấm chỉ vị trí và nút trước/sau
+- Ảnh cao 360px cắt vừa khung, chú thích nằm trên nền đen mờ ở đáy ảnh
+- 3 tab dạng `nav-pills` (Giới thiệu, Lịch trình, Chi phí), bấm tab nào hiện nội dung tab đó
 
 ## Bài 29 - Bảng kết quả học tập
 
