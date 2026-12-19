@@ -24,6 +24,7 @@ Repository chứa các bài tập môn CSE122. Mỗi bài nằm trong một thư
 | `ex16` | Ứng dụng Quản lý danh sách việc cần làm (To-do List) |
 | `ex17` | Kiểm tra dữ liệu biểu mẫu đăng ký bằng JavaScript (Form Validation) |
 | `ex19` | Trang địa danh "Mũi Né – Huyền bí và quyến rũ" |
+| `ex29` | Bảng dữ liệu sinh viên & Phân trang (Bootstrap 6) |
 
 ## Cấu trúc mỗi bài
 
@@ -118,9 +119,17 @@ exNN/
 - Khung nội dung viền nét đứt `2px dashed #E07B00`, tô đỏ các địa danh Phan Thiết, Hòn Rơm
 - Màn hình nhỏ dưới 600px dồn về 1 cột
 
+## Bài 29 - Bảng kết quả học tập
+
+- Dùng Bootstrap 6.0.0-alpha.2 qua CDN, JS nạp dạng module
+- Bảng 5 sinh viên `table table-striped table-hover align-middle`, đầu bảng tối bằng `data-bs-theme="dark"`
+- Huy hiệu trạng thái `badge theme-success` (Đạt) và `theme-warning` (Thi lại)
+- Màn hình hẹp: bảng cuộn ngang trong `.table-responsive` (mỗi ô giữ trên một dòng)
+- Thanh phân trang: bấm trang 1, 2, 3 thì lớp `.active` chuyển sang trang đó
+
 ## Công nghệ
 
-HTML5, CSS3, JavaScript
+HTML5, CSS3, JavaScript, Bootstrap 6
 
 ## Tác giả
 
