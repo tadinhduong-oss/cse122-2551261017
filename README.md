@@ -25,6 +25,7 @@ Repository chứa các bài tập môn CSE122. Mỗi bài nằm trong một thư
 | `ex17` | Kiểm tra dữ liệu biểu mẫu đăng ký bằng JavaScript (Form Validation) |
 | `ex18` | Trang giới thiệu món ăn "Bông điên điển – Món ngon mùa nước nổi" |
 | `ex19` | Trang địa danh "Mũi Né – Huyền bí và quyến rũ" |
+| `ex22` | Chuyển chế độ Tối / Sáng bằng biến CSS và JavaScript |
 | `ex29` | Bảng dữ liệu sinh viên & Phân trang (Bootstrap 6) |
 | `ex30` | Bảng điều khiển quản trị Admin Dashboard (Bootstrap 6) |
 
@@ -128,6 +129,14 @@ exNN/
 - Tiêu đề màu vàng đồng `#C9A227` với `text-shadow` kép tạo khối nổi
 - Khung nội dung viền nét đứt `2px dashed #E07B00`, tô đỏ các địa danh Phan Thiết, Hòn Rơm
 - Màn hình nhỏ dưới 600px dồn về 1 cột
+
+## Bài 22 - Chế độ Tối / Sáng
+
+- Màu nền, chữ, thẻ, viền khai báo bằng biến CSS trong `:root`
+- Chế độ Tối chỉ ghi đè giá trị biến trong `body.toi`, mọi chỗ dùng biến tự đổi màu
+- Công tắc 64×32 có chấm tròn trượt sang phải khi bật (`translateX`)
+- JavaScript bật/tắt lớp `toi`, cập nhật `aria-checked`, nhãn đọc màn hình và dòng trạng thái
+- Chuyển màu mượt bằng `transition`
 
 ## Bài 29 - Bảng kết quả học tập
 
