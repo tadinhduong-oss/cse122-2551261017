@@ -28,6 +28,7 @@ Repository chứa các bài tập môn CSE122. Mỗi bài nằm trong một thư
 | `ex22` | Chuyển chế độ Tối / Sáng bằng biến CSS và JavaScript |
 | `ex25` | Trang du lịch CSE.TLU Travel (Bootstrap 6 Navbar & Grid) |
 | `ex26` | Biểu mẫu đăng ký Câu lạc bộ Lập trình Web (Bootstrap 6 Form) |
+| `ex27` | Danh lam thắng cảnh: thẻ, hộp thoại & accordion (Bootstrap 6) |
 | `ex29` | Bảng dữ liệu sinh viên & Phân trang (Bootstrap 6) |
 | `ex30` | Bảng điều khiển quản trị Admin Dashboard (Bootstrap 6) |
 
@@ -155,6 +156,13 @@ exNN/
 - Các ô bắt buộc dùng `required`, trình duyệt tự báo lỗi khi bỏ trống
 - JavaScript chặn gửi form, đọc dữ liệu và hiện hộp thông báo xanh "Đăng ký thành công" kèm họ tên, mã SV, lớp, kỹ năng
 - Bấm "Nhập lại" thì xoá dữ liệu và ẩn thông báo
+
+## Bài 27 - Danh lam thắng cảnh
+
+- Dùng Bootstrap 6.0.0-alpha.2 qua CDN, 3 thẻ địa danh `sm:col-6 lg:col-4`, ảnh cao 175px
+- Nút "Chi tiết" mở hộp thoại (`dialog`) dùng chung cho cả 3 thẻ
+- JavaScript bắt sự kiện `show.bs.dialog`, lấy tên và thông tin từ `data-title`, `data-info` của nút vừa bấm để điền vào hộp thoại
+- Khung hỏi đáp dạng accordion bằng `<details name="ac">`: mở mục này thì mục kia tự đóng
 
 ## Bài 29 - Bảng kết quả học tập
 
