@@ -136,6 +136,14 @@ body {
 
 /* ===== PHẦN 6: màn hình nhỏ (xong thì nhắn "21 xong mobile") ===== */
 
-/* TODO 6: @media (max-width: 700px): .cong còn 1 cột:
-   grid-template-columns: 1fr;
-   grid-template-areas: "banner" "menu" "main" "qc"; */
+/* Màn hình hẹp: 4 vùng xếp chồng thành 1 cột */
+@media (max-width: 700px) {
+  .cong {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "banner"
+      "menu"
+      "main"
+      "qc";
+  }
+}
