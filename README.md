@@ -34,7 +34,7 @@ Repository chứa các bài tập môn CSE122. Mỗi bài nằm trong một thư
 | `ex26` | Biểu mẫu đăng ký Câu lạc bộ Lập trình Web (Bootstrap 6 Form) |
 | `ex27` | Danh lam thắng cảnh: thẻ, hộp thoại & accordion (Bootstrap 6) |
 | `ex28` | Khám phá điểm đến: trình chiếu ảnh & tab (Bootstrap 6) |
-| `ex29` | Bảng dữ liệu sinh viên & Phân trang (Bootstrap 6) |
+| `ex29` | Bảng kết quả học tập & Phân trang (Bootstrap 6) |
 | `ex30` | Bảng điều khiển quản trị Admin Dashboard (Bootstrap 6) |
 
 ## Cấu trúc mỗi bài
