@@ -26,6 +26,7 @@ Repository chứa các bài tập môn CSE122. Mỗi bài nằm trong một thư
 | `ex18` | Trang giới thiệu món ăn "Bông điên điển – Món ngon mùa nước nổi" |
 | `ex19` | Trang địa danh "Mũi Né – Huyền bí và quyến rũ" |
 | `ex20` | Phòng thí nghiệm hiệu ứng ảnh (CSS filter, transform, mask) |
+| `ex21` | Bố cục trang Hệ thống bài tập bằng CSS Grid Areas |
 | `ex22` | Chuyển chế độ Tối / Sáng bằng biến CSS và JavaScript |
 | `ex25` | Trang du lịch CSE.TLU Travel (Bootstrap 6 Navbar & Grid) |
 | `ex26` | Biểu mẫu đăng ký Câu lạc bộ Lập trình Web (Bootstrap 6 Form) |
@@ -143,6 +144,15 @@ exNN/
 - FlipH, FlipV lật ảnh bằng `transform: scaleX(-1)` / `scaleY(-1)`; Wave dùng bộ lọc SVG `#song`; Mask dùng `mask-image` hình tròn mờ dần ra mép
 - JavaScript đổi lớp hiệu ứng của ảnh theo nút bấm, tô xanh nút đang chọn và cập nhật `aria-pressed`
 - Ảnh đổi hiệu ứng mượt nhờ `transition`
+
+## Bài 21 - Hệ thống bài tập Lập trình Web
+
+- Bố cục 4 vùng bằng `grid-template-areas`: banner trải 3 cột, hàng dưới là menu (200px), nội dung, quảng cáo (160px)
+- Banner xếp logo và tiêu đề nằm ngang, nền đỏ kèm ảnh nền `Nen_banner.jpg`
+- Menu dọc nền đỏ chuyển sang đỏ đậm, cả dòng bấm được, sáng lên khi rê chuột
+- Nội dung chính có hộp vàng 3 mục bài tập nằm ngang (Flexbox) và hộp trắng với 2 dòng chào căn giữa
+- Cột quảng cáo xếp 2 ảnh theo chiều dọc
+- Màn hình dưới 700px: 4 vùng xếp chồng thành 1 cột
 
 ## Bài 22 - Chế độ Tối / Sáng
 
