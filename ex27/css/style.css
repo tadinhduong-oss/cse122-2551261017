@@ -1,5 +1,10 @@
+/* Biến dùng chung: chiều cao ảnh của các thẻ địa danh */
+:root {
+  --card-img-height: 175px;
+}
+
 /* Ảnh 3 thẻ cao 175px, tự cắt cho vừa khung mà không méo */
 .card-img-top {
-  height: 175px;
+  height: var(--card-img-height);
   object-fit: cover;
 }
