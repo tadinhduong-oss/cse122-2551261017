@@ -2,6 +2,13 @@
 
 Repository chứa các bài tập môn CSE122. Mỗi bài nằm trong một thư mục riêng `exNN`.
 
+## Tác giả
+
+- Họ tên: Ta Dinh Duong
+- Mã sinh viên: 2551261017
+- Lớp: CSE122-67TTNT01
+- GitHub: [tadinhduong-oss](https://github.com/tadinhduong-oss)
+
 ## Danh sách bài
 
 | Thư mục | Bài |
@@ -51,9 +58,21 @@ exNN/
 
 ## Cách chạy
 
+Cách 1 - mở trực tiếp:
+
 1. Tải repository về máy: **Code → Download ZIP**, rồi giải nén.
-2. Vào thư mục của bài, ví dụ `ex09`.
-3. Mở `index.html` bằng trình duyệt.
+2. Vào thư mục của bài, ví dụ `ex09`, mở `index.html` bằng trình duyệt.
+
+Cách 2 - dùng dòng lệnh (cần Git và Node.js):
+
+```bash
+git clone https://github.com/tadinhduong-oss/cse122-2551261017.git
+cd cse122-2551261017
+npm start
+```
+
+Sau đó mở `http://localhost:8080/ex09/` (đổi `ex09` thành bài cần xem).
+Các bài 25–30 nạp Bootstrap 6 từ CDN nên cần có mạng.
 
 ## Bài 09 - CV Online
 
@@ -207,7 +226,7 @@ exNN/
 
 - Dùng Bootstrap 6.0.0-alpha.2 qua CDN, nội dung rộng tối đa 900px
 - Trình chiếu `carousel carousel-overlay` 3 ảnh tự chạy, có chấm chỉ vị trí và nút trước/sau
-- Ảnh cao 360px cắt vừa khung, chú thích nằm trên nền đen mờ ở đáy ảnh
+- Ảnh cao 360px cắt vừa khung (màn hình dưới 576px còn 220px), chú thích nằm trên nền đen mờ ở đáy ảnh
 - 3 tab dạng `nav-pills` (Giới thiệu, Lịch trình, Chi phí), bấm tab nào hiện nội dung tab đó
 
 ## Bài 29 - Bảng kết quả học tập
@@ -216,7 +235,7 @@ exNN/
 - Bảng 5 sinh viên `table table-striped table-hover align-middle`, đầu bảng tối bằng `data-bs-theme="dark"`
 - Huy hiệu trạng thái `badge theme-success` (Đạt) và `theme-warning` (Thi lại)
 - Màn hình hẹp: bảng cuộn ngang trong `.table-responsive` (mỗi ô giữ trên một dòng)
-- Thanh phân trang: bấm trang 1, 2, 3 thì lớp `.active` chuyển sang trang đó
+- Thanh phân trang: bấm trang 1, 2, 3 hoặc Trước / Sau thì lớp `.active` chuyển sang trang đó; ở trang đầu khoá "Trước", trang cuối khoá "Sau"
 
 ## Bài 30 - Admin Dashboard
 
@@ -224,14 +243,8 @@ exNN/
 - Thanh bên tối `bg-inverse` rộng 230px, mục đang chọn tô xanh `bg-primary`
 - 4 thẻ chỉ số `md:col-3`, mỗi thẻ có thanh tiến độ cao 6px (`--bs-progress-height`)
 - Danh sách tiến độ theo chương `list-group-flush` kèm huy hiệu màu
-- Dưới 768px các thẻ chỉ số xếp thành 1 cột
+- Dưới 768px thanh bên trải hết chiều ngang và nằm trên, các thẻ chỉ số xếp thành 1 cột
 
 ## Công nghệ
 
 HTML5, CSS3, JavaScript, Bootstrap 6
-
-## Tác giả
-
-- Họ tên: Ta Dinh Duong
-- Mã sinh viên: 2551261017
-- Lớp: CSE122-67TTNT01
