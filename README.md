@@ -28,6 +28,7 @@ Repository chứa các bài tập môn CSE122. Mỗi bài nằm trong một thư
 | `ex20` | Phòng thí nghiệm hiệu ứng ảnh (CSS filter, transform, mask) |
 | `ex21` | Bố cục trang Hệ thống bài tập bằng CSS Grid Areas |
 | `ex22` | Chuyển chế độ Tối / Sáng bằng biến CSS và JavaScript |
+| `ex23` | Thư viện ảnh với hiệu ứng Hover (zoom & lớp phủ) |
 | `ex25` | Trang du lịch CSE.TLU Travel (Bootstrap 6 Navbar & Grid) |
 | `ex26` | Biểu mẫu đăng ký Câu lạc bộ Lập trình Web (Bootstrap 6 Form) |
 | `ex27` | Danh lam thắng cảnh: thẻ, hộp thoại & accordion (Bootstrap 6) |
@@ -161,6 +162,14 @@ exNN/
 - Công tắc 64×32 có chấm tròn trượt sang phải khi bật (`translateX`)
 - JavaScript bật/tắt lớp `toi`, cập nhật `aria-checked`, nhãn đọc màn hình và dòng trạng thái
 - Chuyển màu mượt bằng `transition`
+
+## Bài 23 - Thư viện ảnh hiệu ứng Hover
+
+- Lưới 6 ảnh danh thắng, 3 cột đều nhau bằng CSS Grid
+- Ô ảnh bo góc 12px, đổ bóng mềm, `overflow: hidden` cắt phần ảnh tràn ra
+- Ảnh cao 180px cắt vừa khung bằng `object-fit: cover`
+- Rê chuột vào ô thì ảnh phóng to mượt (`transform: scale(1.12)`, `transition` 0.4s)
+- Tên địa danh nằm ở đáy ô trên lớp phủ chuyển từ trong suốt sang đen mờ (`linear-gradient`)
 
 ## Bài 25 - CSE.TLU Travel
 
