@@ -8,3 +8,10 @@
   --bs-progress-height: 6px;
   margin-top: 0.75rem;
 }
+
+/* Màn hình nhỏ: thanh bên trải hết chiều ngang, nằm trên phần nội dung */
+@media (max-width: 767.98px) {
+  .sidebar {
+    width: 100%;
+  }
+}
