@@ -1,17 +1,23 @@
+/* Biến dùng chung: độ rộng trang và chiều cao ảnh trình chiếu */
+:root {
+  --page-width: 900px;
+  --slide-height: 360px;
+}
+
 /* Nội dung trang rộng tối đa 900px */
 .container {
-  max-width: 900px;
+  max-width: var(--page-width);
 }
 
 /* Ảnh trình chiếu cao 360px, tự cắt cho vừa khung mà không méo */
 .carousel-item img {
-  height: 360px;
+  height: var(--slide-height);
   object-fit: cover;
 }
 
 /* Màn hình nhỏ: ảnh trình chiếu thấp hơn để không chiếm hết chiều cao */
 @media (max-width: 575.98px) {
-  .carousel-item img {
-    height: 220px;
+  :root {
+    --slide-height: 220px;
   }
 }
