@@ -8,3 +8,10 @@
   height: 360px;
   object-fit: cover;
 }
+
+/* Màn hình nhỏ: ảnh trình chiếu thấp hơn để không chiếm hết chiều cao */
+@media (max-width: 575.98px) {
+  .carousel-item img {
+    height: 220px;
+  }
+}
