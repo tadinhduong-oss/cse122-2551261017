@@ -29,6 +29,7 @@ Repository chứa các bài tập môn CSE122. Mỗi bài nằm trong một thư
 | `ex21` | Bố cục trang Hệ thống bài tập bằng CSS Grid Areas |
 | `ex22` | Chuyển chế độ Tối / Sáng bằng biến CSS và JavaScript |
 | `ex23` | Thư viện ảnh với hiệu ứng Hover (zoom & lớp phủ) |
+| `ex24` | Bảng giá khoá học 3 gói, làm nổi bật gói Pro |
 | `ex25` | Trang du lịch CSE.TLU Travel (Bootstrap 6 Navbar & Grid) |
 | `ex26` | Biểu mẫu đăng ký Câu lạc bộ Lập trình Web (Bootstrap 6 Form) |
 | `ex27` | Danh lam thắng cảnh: thẻ, hộp thoại & accordion (Bootstrap 6) |
@@ -170,6 +171,14 @@ exNN/
 - Ảnh cao 180px cắt vừa khung bằng `object-fit: cover`
 - Rê chuột vào ô thì ảnh phóng to mượt (`transform: scale(1.12)`, `transition` 0.4s)
 - Tên địa danh nằm ở đáy ô trên lớp phủ chuyển từ trong suốt sang đen mờ (`linear-gradient`)
+
+## Bài 24 - Bảng giá khoá học
+
+- 3 thẻ gói (Starter, Pro, Team) trên lưới 3 cột, các thẻ cao bằng nhau
+- Mỗi thẻ là Flexbox xếp dọc, danh sách quyền lợi `flex: 1` đẩy nút xuống đáy nên các nút thẳng hàng
+- Rê chuột thì thẻ nhích lên và đổ bóng
+- Gói Pro ở giữa viền tím, nhấc cao 10px, bóng tím, nút nền tím chữ trắng
+- Màn hình từ 768px trở xuống: 3 gói xếp 1 cột, gói Pro không nhấc cao nữa
 
 ## Bài 25 - CSE.TLU Travel
 
