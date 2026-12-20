@@ -2,7 +2,7 @@
 const frm = document.getElementById('frmClb');
 const ketQua = document.getElementById('ketQua');
 
-frm.addEventListener('submit', function (e) {
+frm.addEventListener('submit', (e) => {
   // Chặn tải lại trang
   e.preventDefault();
 
@@ -19,10 +19,10 @@ frm.addEventListener('submit', function (e) {
   const kyNang = frm.querySelector('input[name="kn"]:checked').value;
 
   // Dùng textContent để chữ người dùng gõ chỉ hiện ra như chữ, không chạy thành HTML
-  ketQua.textContent = 'Đăng ký thành công: ' + hoTen + ' (' + maSv + ' - ' + lop + ') | Kỹ năng: ' + kyNang;
+  ketQua.textContent = `Đăng ký thành công: ${hoTen} (${maSv} - ${lop}) | Kỹ năng: ${kyNang}`;
   ketQua.classList.remove('d-none');
 });
 
-frm.addEventListener('reset', function () {
+frm.addEventListener('reset', () => {
   ketQua.classList.add('d-none');
 });
