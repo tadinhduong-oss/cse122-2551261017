@@ -1,4 +1,9 @@
+/* Biến dùng chung: đổi độ rộng thẻ biểu mẫu chỉ cần sửa ở đây */
+:root {
+  --club-width: 720px;
+}
+
 /* Thẻ biểu mẫu rộng tối đa 720px, căn giữa nhờ lớp mx-auto */
 .club-card {
-  max-width: 720px;
+  max-width: var(--club-width);
 }
