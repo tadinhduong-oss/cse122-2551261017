@@ -56,6 +56,8 @@ exNN/
 └── images/        (nếu bài có ảnh)
 ```
 
+Từ bài 26, mỗi thư mục bài có thêm `README.md` riêng (mô tả, ảnh chụp kết quả `images/screenshot.png`, cấu trúc thư mục).
+
 ## Cách chạy
 
 Cách 1 - mở trực tiếp:
