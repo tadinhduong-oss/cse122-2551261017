@@ -71,16 +71,32 @@
 
   <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
   <script type="module">
-    // Bấm trang 1, 2, 3 thì chuyển lớp .active sang trang đó
-    const trang = [...document.querySelectorAll('#phanTrang .page-link')].filter(a => /^\d+$/.test(a.textContent));
-    trang.forEach(a => a.addEventListener('click', (e) => {
-      e.preventDefault();
-      trang.forEach(x => {
-        x.parentElement.classList.remove('active');
-        x.removeAttribute('aria-current');
+    // Bấm trang 1, 2, 3 (hoặc Trước / Sau) thì chuyển lớp .active sang trang đó
+    const links = [...document.querySelectorAll('#phanTrang .page-link')];
+    const trang = links.filter(a => /^\d+$/.test(a.textContent));
+    const nutTruoc = links[0].parentElement;
+    const nutSau = links[links.length - 1].parentElement;
+    let hienTai = 0;
+
+    const chonTrang = (i) => {
+      hienTai = i;
+      trang.forEach((a, k) => {
+        a.parentElement.classList.toggle('active', k === i);
+        if (k === i) a.setAttribute('aria-current', 'page');
+        else a.removeAttribute('aria-current');
       });
-      a.parentElement.classList.add('active');
-      a.setAttribute('aria-current', 'page');
+      // Trang đầu thì khoá "Trước", trang cuối thì khoá "Sau"
+      nutTruoc.classList.toggle('disabled', i === 0);
+      nutSau.classList.toggle('disabled', i === trang.length - 1);
+    };
+
+    links.forEach(a => a.addEventListener('click', (e) => {
+      // Chặn href="#" kéo trang lên đầu
+      e.preventDefault();
+      if (a.parentElement.classList.contains('disabled')) return;
+      if (a.parentElement === nutTruoc) chonTrang(hienTai - 1);
+      else if (a.parentElement === nutSau) chonTrang(hienTai + 1);
+      else chonTrang(trang.indexOf(a));
     }));
   </script>
 </body>
