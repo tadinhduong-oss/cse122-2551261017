@@ -1,17 +1,23 @@
+/* Biến dùng chung: độ rộng thanh bên và độ dày thanh tiến độ */
+:root {
+  --sidebar-width: 230px;
+  --progress-height: 6px;
+}
+
 /* Thanh bên cố định rộng 230px, cột nội dung chiếm phần còn lại */
 .sidebar {
-  width: 230px;
+  width: var(--sidebar-width);
 }
 
 /* Thanh tiến độ mảnh, cao 6px, cách con số phía trên */
 .progress {
-  --bs-progress-height: 6px;
+  --bs-progress-height: var(--progress-height);
   margin-top: 0.75rem;
 }
 
 /* Màn hình nhỏ: thanh bên trải hết chiều ngang, nằm trên phần nội dung */
 @media (max-width: 767.98px) {
-  .sidebar {
-    width: 100%;
+  :root {
+    --sidebar-width: 100%;
   }
 }
